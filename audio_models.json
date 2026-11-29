@@ -73,9 +73,9 @@
     "community": false,
     "description": "Transcribe conversations even when speakers switch languages. Supply context for unfamiliar words.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "audio"
@@ -330,6 +330,84 @@
     "title": "Whisper Large v3 Turbo"
   },
   {
+    "added_date": 1795905460000,
+    "aliases": [
+      "sharktide/tts-1-hd:azure"
+    ],
+    "alpha": true,
+    "brand_icon_url": "https://media.pollinations.ai/6bbc6a88-94db-49a1-896f-d398d640e291",
+    "brand_url": "https://inferenceport.ai/",
+    "capabilities": [],
+    "category": "audio",
+    "community": true,
+    "description": "OpenAI TTS-1 High Definition served by Azure OpenAI Service in Sweden Central",
+    "health": {
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text"
+    ],
+    "name": "community/sharktide/tts-1-hd:azure",
+    "output_modalities": [
+      "audio"
+    ],
+    "paid_only": true,
+    "per_user_rpm": null,
+    "pricing": {
+      "completionAudioTokens": "0.000024",
+      "currency": "pollen"
+    },
+    "publisher": "InferencePort AI, InferencePort LLC.",
+    "required_safety": [
+      "sexual"
+    ],
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "title": "Azure OpenAI TTS-1 HD"
+  },
+  {
+    "added_date": 1795905254000,
+    "aliases": [
+      "sharktide/tts-1:azure"
+    ],
+    "alpha": true,
+    "brand_icon_url": "https://media.pollinations.ai/6bbc6a88-94db-49a1-896f-d398d640e291",
+    "brand_url": "https://inferenceport.ai/",
+    "capabilities": [],
+    "category": "audio",
+    "community": true,
+    "description": "OpenAI TTS-1 served Azure OpenAI Service in Sweden Central",
+    "health": {
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text"
+    ],
+    "name": "community/sharktide/tts-1:azure",
+    "output_modalities": [
+      "audio"
+    ],
+    "paid_only": true,
+    "per_user_rpm": null,
+    "pricing": {
+      "completionAudioTokens": "0.000012",
+      "currency": "pollen"
+    },
+    "publisher": "InferencePort AI, InferencePort LLC.",
+    "required_safety": [
+      "sexual"
+    ],
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "title": "Azure OpenAI TTS-1"
+  },
+  {
     "added_date": 1778716800000,
     "aliases": [
       "tts-flash",
@@ -342,7 +420,7 @@
     "community": false,
     "description": "Read text aloud with little delay in any of 32 languages.",
     "health": {
-      "requests": 211,
+      "requests": 206,
       "status": "healthy",
       "success_rate": 100
     },
@@ -489,7 +567,7 @@
     "community": false,
     "description": "Narrate text in 29 languages, with timestamps for highlighting the words as you listen.",
     "health": {
-      "requests": 43,
+      "requests": 26,
       "status": "healthy",
       "success_rate": 100
     },
@@ -565,7 +643,7 @@
     "community": false,
     "description": "Turn a short description, such as footsteps on gravel, into a sound effect.",
     "health": {
-      "requests": 11,
+      "requests": 13,
       "status": "healthy",
       "success_rate": 100
     },
@@ -598,7 +676,7 @@
     "community": false,
     "description": "Describe a sound effect or vocal sound and turn it into a clip or repeating loop.",
     "health": {
-      "requests": 43,
+      "requests": 69,
       "status": "healthy",
       "success_rate": 100
     },
@@ -635,7 +713,7 @@
     "community": false,
     "description": "Read a script aloud with cues for pauses and emotion.",
     "health": {
-      "requests": 196,
+      "requests": 12,
       "status": "healthy",
       "success_rate": 100
     },
@@ -780,7 +858,7 @@
     "community": false,
     "description": "Read a script in over 90 languages, using cues in the text to shape the performance.",
     "health": {
-      "requests": 1616,
+      "requests": 353,
       "status": "healthy",
       "success_rate": 100
     },
@@ -851,7 +929,7 @@
     "community": false,
     "description": "Generate speech quickly in over 90 languages, with cues in the script to guide delivery.",
     "health": {
-      "requests": 336,
+      "requests": 63,
       "status": "healthy",
       "success_rate": 100
     },
@@ -925,9 +1003,9 @@
     "community": false,
     "description": "Compose music from a description, optionally using a reference track to guide the sound.",
     "health": {
-      "requests": 6,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -962,7 +1040,7 @@
     "community": false,
     "description": "Compose music from a detailed prompt or guide the result with a reference track.",
     "health": {
-      "requests": 22,
+      "requests": 9,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1003,7 +1081,7 @@
     "community": false,
     "description": "Transcribe interviews in over 90 languages and label who said what.",
     "health": {
-      "requests": 26,
+      "requests": 20,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1033,7 +1111,7 @@
     "community": false,
     "description": "Transcribe a conversation with speaker labels and a timestamp for each word.",
     "health": {
-      "requests": 1,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1152,9 +1230,9 @@
     "community": false,
     "description": "Read a passage aloud in multiple languages and describe the emotion you want the voice to convey.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 13,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
@@ -1190,9 +1268,9 @@
     "community": false,
     "description": "Transcribe a discussion and label the voices of up to eight speakers.",
     "health": {
-      "requests": 19,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "audio"
@@ -1221,7 +1299,7 @@
     "community": false,
     "description": "Generate spoken clips quickly in a choice of 30 voices.",
     "health": {
-      "requests": 73,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1292,7 +1370,7 @@
     "community": false,
     "description": "Narrate a passage in one of 30 voices and describe the delivery you want.",
     "health": {
-      "requests": 971,
+      "requests": 2138,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1371,7 +1449,7 @@
     "description": "Turn an idea into a 30-second music clip, with vocals or instruments alone.",
     "flat_rate": true,
     "health": {
-      "requests": 51,
+      "requests": 3,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1405,9 +1483,9 @@
     "description": "Compose a full song with vocals or instruments and describe how each section should sound.",
     "flat_rate": true,
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 11,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
@@ -1443,7 +1521,7 @@
     "community": false,
     "description": "Read text aloud with a choice of 54 voices across eight languages.",
     "health": {
-      "requests": 47,
+      "requests": 129,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1532,7 +1610,7 @@
     "community": false,
     "description": "Transcribe a recording with timestamps for each passage. The model detects the language.",
     "health": {
-      "requests": 4,
+      "requests": 157,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1562,7 +1640,7 @@
     "community": false,
     "description": "Narrate long passages in a consistent voice across 23 languages.",
     "health": {
-      "requests": 73,
+      "requests": 36,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1694,7 +1772,7 @@
     "community": false,
     "description": "Turn written replies into speech with little delay in any of 23 languages.",
     "health": {
-      "requests": 9,
+      "requests": 59,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1829,7 +1907,7 @@
     "community": false,
     "description": "Transcribe speech in multiple languages and supply context for names or specialized terms.",
     "health": {
-      "requests": 7,
+      "requests": 16,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1862,9 +1940,9 @@
     "community": false,
     "description": "Turn text into speech quickly using one of six voices.",
     "health": {
-      "requests": 355,
+      "requests": 356,
       "status": "healthy",
-      "success_rate": 99.71830985915493
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
@@ -1905,7 +1983,7 @@
     "community": false,
     "description": "Generate high-quality narration in one of six voices.",
     "health": {
-      "requests": 42,
+      "requests": 27,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1950,7 +2028,7 @@
     "community": false,
     "description": "Turn recorded speech into a transcript or a timed subtitle file.",
     "health": {
-      "requests": 203,
+      "requests": 157,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2015,7 +2093,7 @@
     "community": false,
     "description": "Turn text into speech and describe the tone, emotion or dialect you want.",
     "health": {
-      "requests": 7,
+      "requests": 22,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2066,9 +2144,9 @@
     "community": false,
     "description": "Read text aloud quickly in multiple languages.",
     "health": {
-      "requests": 6,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -2105,9 +2183,9 @@
     "community": false,
     "description": "Read English dialogue or narration in one of six conversational voices.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 25,
+      "status": "down",
+      "success_rate": 72
     },
     "input_modalities": [
       "text"
@@ -2228,9 +2306,9 @@
     "description": "Create stereo music or soundscapes that run for over six minutes.",
     "flat_rate": true,
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 3,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -2267,9 +2345,9 @@
     "community": false,
     "description": "Turn speech into formatted text with speaker labels and word timestamps.",
     "health": {
-      "requests": 38,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "audio"
@@ -2299,9 +2377,9 @@
     "community": false,
     "description": "Read text in one of 28 voices, with cues in the script for how each line should sound.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 46,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
