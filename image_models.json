@@ -12,7 +12,7 @@
     "description": "Create an image up to 2K or edit an existing picture by describing the change.",
     "flat_rate": true,
     "health": {
-      "requests": 2,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -53,9 +53,9 @@
     "description": "Create or edit a detailed 4K image from a description and reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 3,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -90,7 +90,7 @@
     "description": "Create or edit a 1K or 2K image using up to ten reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 3,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
@@ -153,7 +153,7 @@
     "description": "Create an image up to 4K or guide an edit with up to ten reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 41,
+      "requests": 22,
       "status": "healthy",
       "success_rate": 100
     },
@@ -198,9 +198,9 @@
     "description": "Edit a picture in plain language to replace an object, change its style, or refine a detail.",
     "flat_rate": true,
     "health": {
-      "requests": 326,
+      "requests": 555,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 97.47747747747748
     },
     "input_modalities": [
       "text",
@@ -237,9 +237,9 @@
     "description": "Turn text into quick image drafts to explore several ideas.",
     "flat_rate": true,
     "health": {
-      "requests": 20495,
-      "status": "healthy",
-      "success_rate": 99.98048304464503
+      "requests": 19098,
+      "status": "degraded",
+      "success_rate": 94.08315006806995
     },
     "input_modalities": [
       "text"
@@ -272,9 +272,9 @@
     "description": "Generate images at the dimensions you choose. Reuse a seed to repeat a result.",
     "flat_rate": true,
     "health": {
-      "requests": 55,
+      "requests": 76,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 96.05263157894737
     },
     "input_modalities": [
       "text"
@@ -308,9 +308,9 @@
     "description": "Create designs with readable lettering, or adjust how closely an edit follows your instructions.",
     "flat_rate": true,
     "health": {
-      "requests": 121,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 167,
+      "status": "degraded",
+      "success_rate": 88.62275449101796
     },
     "input_modalities": [
       "text",
@@ -357,9 +357,9 @@
     "description": "Quickly generate or edit an image up to 2.4 megapixels using reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 5074,
+      "requests": 4249,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 97.15227112261708
     },
     "input_modalities": [
       "text",
@@ -395,9 +395,9 @@
     "description": "Combine details from several reference pictures while keeping subjects consistent in the finished image.",
     "flat_rate": true,
     "health": {
-      "requests": 4,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -454,9 +454,9 @@
     "description": "Build a detailed image from a description and up to eight reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 131,
+      "requests": 57,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 96.49122807017544
     },
     "input_modalities": [
       "text",
@@ -514,7 +514,7 @@
     "description": "ByteDance image generation and editing with up to ten references",
     "flat_rate": true,
     "health": {
-      "requests": 86,
+      "requests": 30,
       "status": "healthy",
       "success_rate": 100
     },
@@ -581,7 +581,7 @@
     "description": "Turn a description into a realistic scene or use reference pictures to guide an edit.",
     "flat_rate": true,
     "health": {
-      "requests": 14,
+      "requests": 47,
       "status": "healthy",
       "success_rate": 100
     },
@@ -620,7 +620,7 @@
     "description": "Create lifelike scenes and portraits with up to fourteen reference pictures to guide the details.",
     "flat_rate": true,
     "health": {
-      "requests": 31,
+      "requests": 30,
       "status": "healthy",
       "success_rate": 100
     },
@@ -657,9 +657,9 @@
     "description": "Create a 1K or 2K image from a description and up to ten reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 550,
+      "requests": 385,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 99.74025974025975
     },
     "input_modalities": [
       "text",
@@ -722,7 +722,7 @@
     "description": "Create or edit 2K and 3K images with built-in visual reasoning for detailed instructions and reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 1,
+      "requests": 5,
       "status": "healthy",
       "success_rate": 100
     },
@@ -764,9 +764,9 @@
     "description": "Combine details from up to ten reference pictures to create or edit a 2K image.",
     "flat_rate": true,
     "health": {
-      "requests": 85,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 46,
+      "status": "degraded",
+      "success_rate": 93.47826086956522
     },
     "input_modalities": [
       "text",
@@ -791,169 +791,6 @@
       "/v1/chat/completions"
     ],
     "title": "Seedream 5.0 Pro"
-  },
-  {
-    "added_date": 1793486877000,
-    "aliases": [
-      "Saauf/flux-2-klein-4b"
-    ],
-    "alpha": true,
-    "brand_icon_url": "https://media.pollinations.ai/93981a58-f161-44b2-95f5-d16cb52d6d8b",
-    "brand_url": "https://ai.saauf.xyz/",
-    "capabilities": [],
-    "category": "image",
-    "community": true,
-    "description": "Black Forest Labs' fastest FLUX image model, for quick drafts and previews. Up to 1536x1024. More at https://ai.saauf.xyz/models/flux-2-klein-4b",
-    "flat_rate": true,
-    "health": {
-      "requests": 23,
-      "status": "degraded",
-      "success_rate": 82.6086956521739
-    },
-    "input_modalities": [
-      "text"
-    ],
-    "name": "community/Saauf/flux-2-klein-4b",
-    "output_modalities": [
-      "image"
-    ],
-    "paid_only": true,
-    "per_user_rpm": null,
-    "pricing": {
-      "completionImageTokens": "0.25",
-      "currency": "pollen"
-    },
-    "publisher": "SaaufAI",
-    "required_safety": [],
-    "supported_endpoints": [
-      "/v1/images/generations",
-      "/image/{prompt}",
-      "/v1/responses",
-      "/v1/chat/completions"
-    ],
-    "title": "Flux 2 Klein 4B"
-  },
-  {
-    "added_date": 1793486797000,
-    "aliases": [
-      "Saauf/flux-2-klein-9b"
-    ],
-    "alpha": true,
-    "brand_icon_url": "https://media.pollinations.ai/93981a58-f161-44b2-95f5-d16cb52d6d8b",
-    "brand_url": "https://ai.saauf.xyz/",
-    "capabilities": [],
-    "category": "image",
-    "community": true,
-    "description": "The larger FLUX.2 Klein from Black Forest Labs: fast, with more detail than 4B. Up to 1536x1024. More at https://ai.saauf.xyz/models/flux-2-klein-9b",
-    "flat_rate": true,
-    "health": {
-      "requests": 23,
-      "status": "degraded",
-      "success_rate": 82.6086956521739
-    },
-    "input_modalities": [
-      "text"
-    ],
-    "name": "community/Saauf/flux-2-klein-9b",
-    "output_modalities": [
-      "image"
-    ],
-    "paid_only": true,
-    "per_user_rpm": null,
-    "pricing": {
-      "completionImageTokens": "0.24",
-      "currency": "pollen"
-    },
-    "publisher": "SaaufAI",
-    "required_safety": [],
-    "supported_endpoints": [
-      "/v1/images/generations",
-      "/image/{prompt}",
-      "/v1/responses",
-      "/v1/chat/completions"
-    ],
-    "title": "Flux 2 Klein 9B"
-  },
-  {
-    "added_date": 1793486944000,
-    "aliases": [
-      "Saauf/recraft-v4.1-flash"
-    ],
-    "alpha": true,
-    "brand_icon_url": "https://media.pollinations.ai/93981a58-f161-44b2-95f5-d16cb52d6d8b",
-    "brand_url": "https://ai.saauf.xyz/",
-    "capabilities": [],
-    "category": "image",
-    "community": true,
-    "description": "Fast image model from Recraft for photos, illustration and design. Up to 1024x1024. More at https://ai.saauf.xyz/models/recraft-v4.1-flash",
-    "flat_rate": true,
-    "health": {
-      "requests": 23,
-      "status": "degraded",
-      "success_rate": 82.6086956521739
-    },
-    "input_modalities": [
-      "text"
-    ],
-    "name": "community/Saauf/recraft-v4.1-flash",
-    "output_modalities": [
-      "image"
-    ],
-    "paid_only": true,
-    "per_user_rpm": 1,
-    "pricing": {
-      "completionImageTokens": "0.25",
-      "currency": "pollen"
-    },
-    "publisher": "SaaufAI",
-    "required_safety": [],
-    "supported_endpoints": [
-      "/v1/images/generations",
-      "/image/{prompt}",
-      "/v1/responses",
-      "/v1/chat/completions"
-    ],
-    "title": "Recraft v4.1 Flash"
-  },
-  {
-    "added_date": 1792527645000,
-    "aliases": [
-      "Saauf/seedream-5.0-lite"
-    ],
-    "alpha": true,
-    "brand_icon_url": "https://media.pollinations.ai/93981a58-f161-44b2-95f5-d16cb52d6d8b",
-    "brand_url": "https://ai.saauf.xyz/",
-    "capabilities": [],
-    "category": "image",
-    "community": true,
-    "flat_rate": true,
-    "health": {
-      "requests": 23,
-      "status": "degraded",
-      "success_rate": 82.6086956521739
-    },
-    "input_modalities": [
-      "text"
-    ],
-    "name": "community/Saauf/seedream-5.0-lite",
-    "output_modalities": [
-      "image"
-    ],
-    "paid_only": true,
-    "per_user_rpm": null,
-    "pricing": {
-      "completionImageTokens": "0.24",
-      "currency": "pollen"
-    },
-    "publisher": "SaaufAI",
-    "required_safety": [],
-    "supported_endpoints": [
-      "/v1/images/generations",
-      "/image/{prompt}",
-      "/v1/responses",
-      "/v1/chat/completions"
-    ],
-    "title": "Seedream 5.0 Lite"
   },
   {
     "added_date": 1792664131000,
@@ -1009,9 +846,9 @@
     "community": true,
     "flat_rate": true,
     "health": {
-      "requests": 37,
+      "requests": 38,
       "status": "degraded",
-      "success_rate": 94.5945945945946
+      "success_rate": 89.47368421052632
     },
     "input_modalities": [
       "text"
@@ -1093,9 +930,9 @@
     "community": true,
     "flat_rate": true,
     "health": {
-      "requests": 37,
+      "requests": 36,
       "status": "degraded",
-      "success_rate": 91.8918918918919
+      "success_rate": 88.88888888888889
     },
     "input_modalities": [
       "text"
@@ -1174,9 +1011,9 @@
     "community": true,
     "flat_rate": true,
     "health": {
-      "requests": 39,
+      "requests": 40,
       "status": "degraded",
-      "success_rate": 94.87179487179486
+      "success_rate": 95
     },
     "input_modalities": [
       "text"
@@ -1216,9 +1053,9 @@
     "community": true,
     "flat_rate": true,
     "health": {
-      "requests": 41,
+      "requests": 42,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 97.61904761904762
     },
     "input_modalities": [
       "text"
@@ -1256,7 +1093,7 @@
     "description": "Text or reference-image input at the same price as rekty-schnell — draft an idea, then iterate on an existing picture.",
     "flat_rate": true,
     "health": {
-      "requests": 21,
+      "requests": 20,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1338,7 +1175,7 @@
     "description": "Second-generation Rekty image endpoint — text or reference-image input, steady repeatable output at rekty-schnell price.",
     "flat_rate": true,
     "health": {
-      "requests": 21,
+      "requests": 20,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1380,7 +1217,7 @@
     "description": "FLUX.1 [schnell] 4-step text-to-image — 1024x1024, fast and cheap, ~170 images/day capacity",
     "flat_rate": true,
     "health": {
-      "requests": 39,
+      "requests": 40,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1466,9 +1303,9 @@
     "description": "FLUX.2 Pro served by Azure Black Forest Labs\n\nQuest Accepted",
     "flat_rate": true,
     "health": {
-      "requests": 41,
+      "requests": 43,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 95.34883720930233
     },
     "input_modalities": [
       "text",
@@ -1511,7 +1348,7 @@
     "description": "MAI Image 2.6 served by Azure (FLAT PRICING)",
     "flat_rate": true,
     "health": {
-      "requests": 7,
+      "requests": 9,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1556,7 +1393,7 @@
     "description": "MAI Image 2.7 Flash served by Azure (FLAT PRICING)",
     "flat_rate": true,
     "health": {
-      "requests": 12,
+      "requests": 13,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1599,7 +1436,7 @@
     "description": "MAI Image 2.7 served by Azure (FLAT PRICING)",
     "flat_rate": true,
     "health": {
-      "requests": 7,
+      "requests": 9,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1645,8 +1482,8 @@
     "flat_rate": false,
     "health": {
       "requests": 50,
-      "status": "healthy",
-      "success_rate": 100
+      "status": "degraded",
+      "success_rate": 92
     },
     "input_modalities": [
       "text",
@@ -1901,7 +1738,7 @@
     "community": true,
     "flat_rate": true,
     "health": {
-      "requests": 48,
+      "requests": 49,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1985,7 +1822,7 @@
     "community": true,
     "flat_rate": true,
     "health": {
-      "requests": 41,
+      "requests": 42,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2026,7 +1863,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
@@ -2064,7 +1901,7 @@
     "description": "Refer to nobindes.work.gd/docs on how to operate this endpoint!!! ITS HIGHLY RECOMMENDED!!!! YOU NEED TO PROMPT ENGINEER TO GET GOOD RESULTS",
     "flat_rate": true,
     "health": {
-      "requests": 38,
+      "requests": 41,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2142,9 +1979,9 @@
     "description": "Create an image or quickly revise one by describing what to change.",
     "flat_rate": false,
     "health": {
-      "requests": 301,
+      "requests": 172,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 97.09302325581395
     },
     "input_modalities": [
       "text",
@@ -2184,9 +2021,9 @@
     "description": "Turn a complex brief into a detailed image up to 4K.",
     "flat_rate": false,
     "health": {
-      "requests": 40,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 44,
+      "status": "degraded",
+      "success_rate": 90.9090909090909
     },
     "input_modalities": [
       "text",
@@ -2228,7 +2065,7 @@
     "description": "Create or edit images with sharp details and legible lettering.",
     "flat_rate": false,
     "health": {
-      "requests": 2510,
+      "requests": 46,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2273,7 +2110,7 @@
     "description": "Quickly draft an image or try several small edits to a picture.",
     "flat_rate": false,
     "health": {
-      "requests": 428,
+      "requests": 161,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2314,9 +2151,9 @@
     "description": "Create or edit an image up to 2K using a description and reference pictures.",
     "flat_rate": false,
     "health": {
-      "requests": 167,
+      "requests": 234,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98.29059829059828
     },
     "input_modalities": [
       "text",
@@ -2355,7 +2192,7 @@
     "description": "Generate a short 512×512 animated GIF from a text prompt.",
     "flat_rate": false,
     "health": {
-      "requests": 2,
+      "requests": 3,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2473,7 +2310,7 @@
     "description": "Quickly turn a headline or slogan into an image with crisp lettering.",
     "flat_rate": true,
     "health": {
-      "requests": 7,
+      "requests": 103,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2585,7 +2422,7 @@
     "description": "Create illustrations in a style you describe, with clear lettering for titles and posters.",
     "flat_rate": true,
     "health": {
-      "requests": 2,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2619,9 +2456,9 @@
     "description": "Build a realistic scene from detailed instructions and up to five reference images.",
     "flat_rate": false,
     "health": {
-      "requests": 99,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 64,
+      "status": "degraded",
+      "success_rate": 93.75
     },
     "input_modalities": [
       "text",
@@ -2661,9 +2498,9 @@
     "description": "Create or edit realistic pictures with readable text, such as a label on a product.",
     "flat_rate": false,
     "health": {
-      "requests": 251,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 179,
+      "status": "degraded",
+      "success_rate": 94.97206703910615
     },
     "input_modalities": [
       "text",
@@ -2701,9 +2538,9 @@
     "description": "Describe precise changes to an image and guide the edit with up to five reference pictures.",
     "flat_rate": false,
     "health": {
-      "requests": 123,
+      "requests": 154,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 96.75324675324676
     },
     "input_modalities": [
       "text",
@@ -2741,9 +2578,9 @@
     "description": "Quickly try changes to an image using a description and up to five reference pictures.",
     "flat_rate": false,
     "health": {
-      "requests": 1413,
+      "requests": 4803,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98.1261711430356
     },
     "input_modalities": [
       "text",
@@ -2783,7 +2620,7 @@
     "description": "Generate images up to 4K and combine up to 16 references in a single edit",
     "flat_rate": false,
     "health": {
-      "requests": 17,
+      "requests": 8,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2865,9 +2702,9 @@
     "description": "Generate images quickly at up to 4K and combine up to 16 references in a single edit",
     "flat_rate": false,
     "health": {
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -2949,9 +2786,9 @@
     "description": "Draft images or try everyday edits, such as changing the background of a picture.",
     "flat_rate": false,
     "health": {
-      "requests": 281,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 239,
+      "status": "degraded",
+      "success_rate": 92.46861924686193
     },
     "input_modalities": [
       "text",
@@ -2993,7 +2830,7 @@
     "description": "Create a detailed image or describe a small change to make in an existing picture.",
     "flat_rate": false,
     "health": {
-      "requests": 92,
+      "requests": 31,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3036,9 +2873,9 @@
     "description": "Turn detailed instructions into a high-resolution image or use them to edit a picture.",
     "flat_rate": false,
     "health": {
-      "requests": 353,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 717,
+      "status": "degraded",
+      "success_rate": 83.26359832635984
     },
     "input_modalities": [
       "text",
@@ -3076,7 +2913,7 @@
     "description": "Quickly draft images and use reference pictures to guide targeted changes.",
     "flat_rate": false,
     "health": {
-      "requests": 708,
+      "requests": 726,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3116,7 +2953,7 @@
     "description": "Build a detailed scene or use a reference picture to guide a precise edit.",
     "flat_rate": false,
     "health": {
-      "requests": 163,
+      "requests": 133,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3156,9 +2993,9 @@
     "description": "Quickly generate or edit an image while keeping details from your reference pictures.",
     "flat_rate": false,
     "health": {
-      "requests": 40,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 38,
+      "status": "degraded",
+      "success_rate": 92.10526315789474
     },
     "input_modalities": [
       "text",
@@ -3207,9 +3044,9 @@
     "description": "Arrange a detailed scene and refine individual elements while preserving details from your references.",
     "flat_rate": false,
     "health": {
-      "requests": 121,
+      "requests": 152,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 95.39473684210526
     },
     "input_modalities": [
       "text",
@@ -3262,9 +3099,9 @@
     "description": "Try out visual ideas quickly by turning short descriptions into image drafts.",
     "flat_rate": true,
     "health": {
-      "requests": 23,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 60,
+      "status": "down",
+      "success_rate": 31.666666666666664
     },
     "input_modalities": [
       "text"
@@ -3300,7 +3137,7 @@
     "description": "Quickly edit a photo by describing what to change, such as a color or background.",
     "flat_rate": true,
     "health": {
-      "requests": 19,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3337,7 +3174,7 @@
     "description": "Generate editable SVG illustrations, icons, and diagrams from text and reference images.",
     "flat_rate": false,
     "health": {
-      "requests": 5,
+      "requests": 14,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3440,9 +3277,9 @@
     "description": "Create or edit a design with readable lettering and up to ten reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 133,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 2,
+      "status": "down",
+      "success_rate": 50
     },
     "input_modalities": [
       "text",
@@ -3542,9 +3379,9 @@
     "description": "Quickly try image variations using a description and up to ten reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 94,
+      "requests": 1,
       "status": "healthy",
-      "success_rate": 97.87234042553192
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -3581,9 +3418,9 @@
     "description": "Create or edit intricate layouts with crisp text in multiple languages.",
     "flat_rate": true,
     "health": {
-      "requests": 13,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -3642,9 +3479,9 @@
     "description": "Turn a written brief into a quick illustration for a design draft.",
     "flat_rate": true,
     "health": {
-      "requests": 93,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -3718,7 +3555,7 @@
     "description": "Turn text or a reference picture into an editable SVG that stays sharp at any size.",
     "flat_rate": true,
     "health": {
-      "requests": 6,
+      "requests": 3,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3835,9 +3672,9 @@
     "description": "Quickly generate a sharp image from a description using built-in upscaling.",
     "flat_rate": true,
     "health": {
-      "requests": 12048,
-      "status": "healthy",
-      "success_rate": 99.92529880478087
+      "requests": 10720,
+      "status": "degraded",
+      "success_rate": 91.6884328358209
     },
     "input_modalities": [
       "text"
@@ -3873,9 +3710,9 @@
     "description": "Create realistic images or quickly edit a photo by describing the change.",
     "flat_rate": true,
     "health": {
-      "requests": 69,
+      "requests": 181,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 97.79005524861878
     },
     "input_modalities": [
       "text",
@@ -3913,7 +3750,7 @@
     "description": "Create or edit a detailed 1K or 2K image with up to three reference pictures.",
     "flat_rate": true,
     "health": {
-      "requests": 5,
+      "requests": 10,
       "status": "healthy",
       "success_rate": 100
     },
