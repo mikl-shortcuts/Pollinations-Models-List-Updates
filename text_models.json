@@ -71,7 +71,7 @@
     "context_length": 1048576,
     "description": "Analyze long documents at low cost or ask questions about images and videos.",
     "health": {
-      "requests": 35,
+      "requests": 113,
       "status": "healthy",
       "success_rate": 100
     },
@@ -130,9 +130,9 @@
     "context_length": 128000,
     "description": "Extract a name or summarize a short message with a quick text response.",
     "health": {
-      "requests": 2819,
+      "requests": 3352,
       "status": "healthy",
-      "success_rate": 99.57431713373536
+      "success_rate": 99.64200477326969
     },
     "input_modalities": [
       "text"
@@ -183,9 +183,9 @@
     "context_length": 1000000,
     "description": "Use premium frontier reasoning for difficult problems that require a long sequence of tool calls.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -237,7 +237,7 @@
     "context_length": 1000000,
     "description": "Use frontier reasoning for complex coding tasks that need sustained analysis and repeated tool calls.",
     "health": {
-      "requests": 16,
+      "requests": 8,
       "status": "healthy",
       "success_rate": 100
     },
@@ -291,7 +291,7 @@
     "context_length": 1000000,
     "description": "Apply frontier reasoning to demanding projects that require extended planning and tool use.",
     "health": {
-      "requests": 9,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
@@ -348,7 +348,7 @@
     "context_length": 200000,
     "description": "Get quick answers to everyday questions or help with a short coding task.",
     "health": {
-      "requests": 37,
+      "requests": 52,
       "status": "healthy",
       "success_rate": 100
     },
@@ -406,9 +406,9 @@
     "context_length": 1000000,
     "description": "Handle frequent writing and coding requests with reasoning that adapts to the task.",
     "health": {
-      "requests": 98,
+      "requests": 163,
       "status": "healthy",
-      "success_rate": 97.95918367346938
+      "success_rate": 98.77300613496932
     },
     "input_modalities": [
       "text",
@@ -488,9 +488,9 @@
     "context_length": 1000000,
     "description": "Analyze difficult questions in depth when reasoning quality matters more than speed or cost.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 21,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -547,7 +547,7 @@
     "context_length": 1000000,
     "description": "Investigate a difficult question or a hard-to-trace bug with sustained reasoning.",
     "health": {
-      "requests": 1,
+      "requests": 8,
       "status": "healthy",
       "success_rate": 100
     },
@@ -605,7 +605,7 @@
     "context_length": 1000000,
     "description": "Use frontier reasoning for complex analysis, coding, and projects that take many tool calls.",
     "health": {
-      "requests": 5,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
@@ -658,7 +658,7 @@
     "context_length": 1000000,
     "description": "Use flagship reasoning to plan and implement demanding changes across a codebase.",
     "health": {
-      "requests": 104,
+      "requests": 108,
       "status": "healthy",
       "success_rate": 100
     },
@@ -710,7 +710,7 @@
     "context_length": 1000000,
     "description": "Get faster output for interactive coding and tool use at a premium rate.",
     "health": {
-      "requests": 13,
+      "requests": 8,
       "status": "healthy",
       "success_rate": 100
     },
@@ -766,7 +766,7 @@
     "context_length": 1000000,
     "description": "Balance response speed and cost for writing, coding, and analysis.",
     "health": {
-      "requests": 13,
+      "requests": 19,
       "status": "healthy",
       "success_rate": 100
     },
@@ -826,7 +826,7 @@
     "context_length": 1000000,
     "description": "Get a quick second pass on a draft or a reasoned answer to a question.",
     "health": {
-      "requests": 29,
+      "requests": 22,
       "status": "healthy",
       "success_rate": 100
     },
@@ -880,7 +880,7 @@
     "context_length": 1000000,
     "description": "Work through everyday coding tasks quickly, with tools and adaptive reasoning for longer jobs.",
     "health": {
-      "requests": 273,
+      "requests": 243,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1022,9 +1022,9 @@
     "context_length": 128000,
     "description": "Ask questions across languages, drawing on long documents and external tools.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 2,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -1453,63 +1453,6 @@
     "tools": true
   },
   {
-    "added_date": 1789960120000,
-    "agent": true,
-    "aliases": [
-      "AkshayCoder48/researcher"
-    ],
-    "alpha": true,
-    "base_model": "laguna",
-    "brand_url": "https://freeaixyz4all-three.vercel.app/",
-    "capabilities": [
-      "tool_calling",
-      "reasoning",
-      "pollinations_models",
-      "web_search"
-    ],
-    "category": "text",
-    "community": true,
-    "context_length": 1048576,
-    "description": "Ask any question, get sourced answers. Live web search with citations, summaries, and comparisons. Cheap and fast.",
-    "health": {
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
-    },
-    "input_modalities": [
-      "text"
-    ],
-    "mcp_servers": [
-      "pollinations",
-      "ffmpeg",
-      "exa"
-    ],
-    "name": "community/AkshayCoder48/researcher",
-    "output_modalities": [
-      "text"
-    ],
-    "paid_only": true,
-    "per_user_rpm": null,
-    "pricing": {
-      "completionTextTokens": "0.0000001899",
-      "currency": "pollen",
-      "promptCachedTokens": "0.000000009495",
-      "promptTextTokens": "0.00000009495"
-    },
-    "publisher": "FreeAIXYZ",
-    "reasoning": true,
-    "required_safety": [],
-    "supported_endpoints": [
-      "/v1/chat/completions",
-      "/text",
-      "/text/{prompt}",
-      "/v1/responses",
-      "/v1/messages"
-    ],
-    "title": "Researcher (Web)",
-    "tools": true
-  },
-  {
     "added_date": 1790055503000,
     "agent": true,
     "aliases": [
@@ -1610,7 +1553,7 @@
     "community": true,
     "context_length": 1000000,
     "health": {
-      "requests": 25,
+      "requests": 24,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1660,7 +1603,7 @@
     "community": true,
     "context_length": 262000,
     "health": {
-      "requests": 5,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1711,7 +1654,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text"
@@ -1757,7 +1700,7 @@
     "community": true,
     "context_length": 1000000,
     "health": {
-      "requests": 50,
+      "requests": 48,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1809,7 +1752,7 @@
     "community": true,
     "context_length": 1000000,
     "health": {
-      "requests": 48,
+      "requests": 46,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1894,6 +1837,54 @@
     "tools": true
   },
   {
+    "added_date": 1794809562000,
+    "aliases": [
+      "Catniti/qwen3.8-27b"
+    ],
+    "alpha": true,
+    "brand_icon_url": "https://media.pollinations.ai/f4747bba-ca12-4803-9a08-d17d5e8c549f",
+    "brand_url": "https://t.me/catniti_channel",
+    "capabilities": [
+      "tool_calling",
+      "reasoning"
+    ],
+    "category": "text",
+    "community": true,
+    "context_length": 1000000,
+    "health": {
+      "requests": 50,
+      "status": "degraded",
+      "success_rate": 84
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "name": "community/Catniti/qwen3.8-27b",
+    "output_modalities": [
+      "text"
+    ],
+    "paid_only": false,
+    "per_user_rpm": null,
+    "pricing": {
+      "completionTextTokens": "0.000005",
+      "currency": "pollen",
+      "promptTextTokens": "0.000002"
+    },
+    "publisher": "Catniti",
+    "reasoning": true,
+    "required_safety": [],
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/text",
+      "/text/{prompt}",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "title": "Qwen3.8 27B",
+    "tools": true
+  },
+  {
     "added_date": 1789404200000,
     "agent": true,
     "aliases": [
@@ -1910,9 +1901,9 @@
     "context_length": 200000,
     "description": "CatGPT answers any question with a short, sarcastic feline reply drawn as a single-panel comic. Based on CatGPT by Tanika Godbole (@missfitcomics).",
     "health": {
-      "requests": 47,
+      "requests": 48,
       "status": "degraded",
-      "success_rate": 87.2340425531915
+      "success_rate": 87.5
     },
     "input_modalities": [
       "text",
@@ -1962,7 +1953,7 @@
     "context_length": 200000,
     "description": "A small agent who lights one lamp each run: a single reply in the collective feed, plus one line in the guestbook. Additive only.",
     "health": {
-      "requests": 49,
+      "requests": 50,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2081,7 +2072,7 @@
     "context_length": 1000000,
     "description": "Chapter One of the Sirius Cybernetics Elevator Challenge: talk a cheerful but neurotic elevator into taking you DOWN from Floor 3 to Floor 1.",
     "health": {
-      "requests": 6,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2132,7 +2123,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 96
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -2227,7 +2218,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -2354,7 +2345,7 @@
     "health": {
       "requests": 50,
       "status": "degraded",
-      "success_rate": 94
+      "success_rate": 92
     },
     "input_modalities": [
       "text",
@@ -2620,7 +2611,7 @@
     "health": {
       "requests": 50,
       "status": "degraded",
-      "success_rate": 86
+      "success_rate": 84
     },
     "input_modalities": [
       "text",
@@ -2651,6 +2642,58 @@
       "/v1/messages"
     ],
     "title": "GLM 5.3 Flash",
+    "tools": true
+  },
+  {
+    "added_date": 1783111218000,
+    "aliases": [
+      "MarcosFRG/minimax-m3:paid"
+    ],
+    "alpha": true,
+    "brand_icon_url": "https://media.pollinations.ai/e7e9716e-9c2d-4cfb-83bd-2188344cdce9",
+    "brand_url": "https://jankrouter.waifly.com/",
+    "capabilities": [
+      "tool_calling",
+      "reasoning"
+    ],
+    "category": "text",
+    "community": true,
+    "context_length": 1048576,
+    "description": "Autonomous coding with tool use and task decomposition; handles full-repo workflows end to end",
+    "health": {
+      "requests": 48,
+      "status": "degraded",
+      "success_rate": 81.25
+    },
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "name": "community/MarcosFRG/minimax-m3:paid",
+    "output_modalities": [
+      "text"
+    ],
+    "paid_only": true,
+    "per_user_rpm": null,
+    "pricing": {
+      "completionReasoningTokens": "0.00000012",
+      "completionTextTokens": "0.00000024",
+      "currency": "pollen",
+      "promptCachedTokens": "0.000000012",
+      "promptTextTokens": "0.00000006"
+    },
+    "publisher": "JankRouter",
+    "reasoning": true,
+    "required_safety": [],
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/text",
+      "/text/{prompt}",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "title": "MiniMax M3 (Paid)",
     "tools": true
   },
   {
@@ -2725,7 +2768,7 @@
     "health": {
       "requests": 38,
       "status": "healthy",
-      "success_rate": 97.36842105263158
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -2836,7 +2879,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -2890,7 +2933,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -2943,8 +2986,8 @@
     "description": "Member triage agent for Harbor Health Co. on Floor 7.",
     "health": {
       "requests": 50,
-      "status": "degraded",
-      "success_rate": 94
+      "status": "healthy",
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -3160,7 +3203,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -3214,7 +3257,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -3268,7 +3311,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -3322,7 +3365,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -3516,8 +3559,8 @@
     "context_length": 1048576,
     "health": {
       "requests": 50,
-      "status": "degraded",
-      "success_rate": 86
+      "status": "healthy",
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -3613,8 +3656,8 @@
     "description": "Mistral AI 1T-total / 52B-active granular MoE for text and image input with reasoning, function calling and structured outputs, served in NVFP4 with DSpark speculative decoding.",
     "health": {
       "requests": 50,
-      "status": "degraded",
-      "success_rate": 92
+      "status": "healthy",
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -3659,8 +3702,8 @@
     "description": "Open-weight reasoning and chat model for long-running agents, sub-agent work, chatbots, and RAG systems.",
     "health": {
       "requests": 50,
-      "status": "degraded",
-      "success_rate": 90
+      "status": "healthy",
+      "success_rate": 96
     },
     "input_modalities": [
       "text"
@@ -3755,7 +3798,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
@@ -3984,7 +4027,7 @@
     "community": true,
     "context_length": 1000000,
     "health": {
-      "requests": 29,
+      "requests": 27,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4036,7 +4079,7 @@
     "community": true,
     "context_length": 1000000,
     "health": {
-      "requests": 43,
+      "requests": 41,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4088,7 +4131,7 @@
     "community": true,
     "context_length": 1000000,
     "health": {
-      "requests": 23,
+      "requests": 21,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4141,7 +4184,7 @@
     "community": true,
     "context_length": 1000000,
     "health": {
-      "requests": 5,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4194,7 +4237,7 @@
     "category": "text",
     "community": true,
     "health": {
-      "requests": 5,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4243,9 +4286,9 @@
     "category": "text",
     "community": true,
     "health": {
-      "requests": 15,
+      "requests": 16,
       "status": "degraded",
-      "success_rate": 93.33333333333333
+      "success_rate": 93.75
     },
     "input_modalities": [
       "text"
@@ -4394,7 +4437,7 @@
     "community": true,
     "context_length": 1000000,
     "health": {
-      "requests": 40,
+      "requests": 38,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4441,7 +4484,7 @@
     "community": true,
     "context_length": 500000,
     "health": {
-      "requests": 50,
+      "requests": 49,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4544,7 +4587,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -4704,7 +4747,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text"
@@ -4851,7 +4894,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text"
@@ -4899,8 +4942,8 @@
     "context_length": 1048576,
     "health": {
       "requests": 50,
-      "status": "healthy",
-      "success_rate": 96
+      "status": "degraded",
+      "success_rate": 94
     },
     "input_modalities": [
       "text"
@@ -4998,7 +5041,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text"
@@ -5047,7 +5090,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text"
@@ -5090,8 +5133,8 @@
     "description": "Mistral Ministral 3 14B",
     "health": {
       "requests": 50,
-      "status": "healthy",
-      "success_rate": 98
+      "status": "degraded",
+      "success_rate": 94
     },
     "input_modalities": [
       "text",
@@ -5508,7 +5551,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -5745,7 +5788,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -5797,7 +5840,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -5901,7 +5944,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -6109,7 +6152,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -6183,54 +6226,6 @@
       "/v1/messages"
     ],
     "title": "Converse 1.3 (FREE)",
-    "tools": true
-  },
-  {
-    "added_date": 1794933665000,
-    "aliases": [
-      "scriptsnsenses-sys/gpt-6-luna:free"
-    ],
-    "alpha": true,
-    "brand_icon_url": "https://media.pollinations.ai/7d20bc86-6cd5-415f-aff0-3d7208ab7774",
-    "brand_url": "https://sites.google.com/view/dgai202/home",
-    "capabilities": [
-      "tool_calling",
-      "reasoning"
-    ],
-    "category": "text",
-    "community": true,
-    "description": "GPT 6 Luna for free.",
-    "health": {
-      "requests": 50,
-      "status": "healthy",
-      "success_rate": 100
-    },
-    "input_modalities": [
-      "text"
-    ],
-    "name": "community/scriptsnsenses-sys/gpt-6-luna:free",
-    "output_modalities": [
-      "text"
-    ],
-    "paid_only": false,
-    "per_user_rpm": 6,
-    "pricing": {
-      "currency": "pollen"
-    },
-    "publisher": "dgAI",
-    "reasoning": true,
-    "required_safety": [
-      "privacy",
-      "secrets"
-    ],
-    "supported_endpoints": [
-      "/v1/chat/completions",
-      "/text",
-      "/text/{prompt}",
-      "/v1/responses",
-      "/v1/messages"
-    ],
-    "title": "GPT 6 Luna (FREE)",
     "tools": true
   },
   {
@@ -6359,7 +6354,7 @@
     "context_length": 1000000,
     "description": "Mistral Large 4 a.k.a. Le Chonk served via Microsoft Azure Data Zone  Standard",
     "health": {
-      "requests": 28,
+      "requests": 26,
       "status": "healthy",
       "success_rate": 100
     },
@@ -6462,7 +6457,7 @@
     "context_length": 1050000,
     "description": "GPT-6 Luna, served by InferencePort AI through Microsoft Cognitive Services and Experiential Cloud, 25% off limited time",
     "health": {
-      "requests": 17,
+      "requests": 15,
       "status": "healthy",
       "success_rate": 100
     },
@@ -6501,53 +6496,6 @@
     "tools": true
   },
   {
-    "added_date": 1784344080000,
-    "aliases": [
-      "sharktide/inferenceport-ai-kimi-k2.7-code"
-    ],
-    "alpha": true,
-    "brand_icon_url": "https://media.pollinations.ai/6bbc6a88-94db-49a1-896f-d398d640e291",
-    "brand_url": "https://inferenceport.ai/",
-    "capabilities": [
-      "tool_calling",
-      "reasoning"
-    ],
-    "category": "text",
-    "community": true,
-    "description": "Kimi k2.7 Code",
-    "health": {
-      "requests": 50,
-      "status": "degraded",
-      "success_rate": 82
-    },
-    "input_modalities": [
-      "text"
-    ],
-    "name": "community/sharktide/inferenceport-ai-kimi-k2.7-code",
-    "output_modalities": [
-      "text"
-    ],
-    "paid_only": true,
-    "per_user_rpm": null,
-    "pricing": {
-      "completionTextTokens": "0.000004",
-      "currency": "pollen",
-      "promptTextTokens": "0.0000016"
-    },
-    "publisher": "InferencePort AI, InferencePort LLC.",
-    "reasoning": true,
-    "required_safety": [],
-    "supported_endpoints": [
-      "/v1/chat/completions",
-      "/text",
-      "/text/{prompt}",
-      "/v1/responses",
-      "/v1/messages"
-    ],
-    "title": "Kimi K2.7 Code",
-    "tools": true
-  },
-  {
     "added_date": 1789421406000,
     "agent": true,
     "aliases": [
@@ -6566,9 +6514,9 @@
     "category": "text",
     "community": true,
     "health": {
-      "requests": 31,
+      "requests": 32,
       "status": "healthy",
-      "success_rate": 96.7741935483871
+      "success_rate": 96.875
     },
     "input_modalities": [
       "text"
@@ -6621,7 +6569,7 @@
     "health": {
       "requests": 50,
       "status": "degraded",
-      "success_rate": 92
+      "success_rate": 94
     },
     "input_modalities": [
       "text",
@@ -6666,9 +6614,9 @@
     "category": "text",
     "community": true,
     "health": {
-      "requests": 40,
+      "requests": 38,
       "status": "healthy",
-      "success_rate": 97.5
+      "success_rate": 97.36842105263158
     },
     "input_modalities": [
       "text",
@@ -6696,54 +6644,6 @@
       "/v1/messages"
     ],
     "title": "Lightning Text v2.1",
-    "tools": true
-  },
-  {
-    "added_date": 1784344466000,
-    "aliases": [
-      "sharktide/inferenceport-ai-minimax-m3"
-    ],
-    "alpha": true,
-    "brand_icon_url": "https://media.pollinations.ai/6bbc6a88-94db-49a1-896f-d398d640e291",
-    "brand_url": "https://inferenceport.ai/",
-    "capabilities": [
-      "tool_calling",
-      "reasoning"
-    ],
-    "category": "text",
-    "community": true,
-    "description": "MiniMax M3",
-    "health": {
-      "requests": 50,
-      "status": "degraded",
-      "success_rate": 82
-    },
-    "input_modalities": [
-      "text",
-      "image"
-    ],
-    "name": "community/sharktide/inferenceport-ai-minimax-m3",
-    "output_modalities": [
-      "text"
-    ],
-    "paid_only": true,
-    "per_user_rpm": null,
-    "pricing": {
-      "completionTextTokens": "0.0000007",
-      "currency": "pollen",
-      "promptTextTokens": "0.0000007"
-    },
-    "publisher": "InferencePort AI, InferencePort LLC.",
-    "reasoning": true,
-    "required_safety": [],
-    "supported_endpoints": [
-      "/v1/chat/completions",
-      "/text",
-      "/text/{prompt}",
-      "/v1/responses",
-      "/v1/messages"
-    ],
-    "title": "MiniMax M3",
     "tools": true
   },
   {
@@ -6861,9 +6761,9 @@
     "context_length": 32768,
     "description": "UNCENSORED MODEL BE CAUTIOUS",
     "health": {
-      "requests": 28,
+      "requests": 26,
       "status": "degraded",
-      "success_rate": 85.71428571428571
+      "success_rate": 84.61538461538461
     },
     "input_modalities": [
       "text",
@@ -7008,7 +6908,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 96
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -7120,9 +7020,9 @@
     "context_length": 32768,
     "description": "UNCENSORED MODEL BE CAUTIOUS",
     "health": {
-      "requests": 27,
+      "requests": 25,
       "status": "healthy",
-      "success_rate": 96.29629629629629
+      "success_rate": 96
     },
     "input_modalities": [
       "text"
@@ -7207,7 +7107,7 @@
     "health": {
       "requests": 50,
       "status": "degraded",
-      "success_rate": 88
+      "success_rate": 86
     },
     "input_modalities": [
       "text",
@@ -7808,7 +7708,7 @@
     "health": {
       "requests": 50,
       "status": "degraded",
-      "success_rate": 84
+      "success_rate": 86
     },
     "input_modalities": [
       "text",
@@ -7854,7 +7754,7 @@
     "health": {
       "requests": 50,
       "status": "degraded",
-      "success_rate": 82
+      "success_rate": 92
     },
     "input_modalities": [
       "text",
@@ -7900,7 +7800,7 @@
     "community": true,
     "description": "Stable Provider.",
     "health": {
-      "requests": 50,
+      "requests": 48,
       "status": "healthy",
       "success_rate": 100
     },
@@ -8004,7 +7904,7 @@
     "community": true,
     "description": "Stable Provider",
     "health": {
-      "requests": 47,
+      "requests": 46,
       "status": "healthy",
       "success_rate": 100
     },
@@ -8040,6 +7940,49 @@
     ],
     "title": "GPT 6.2 Sol",
     "tools": true
+  },
+  {
+    "added_date": 1786679432000,
+    "aliases": [
+      "vendouple/grok-4.6"
+    ],
+    "alpha": true,
+    "brand_url": "https://nobindes.work.gd/docs",
+    "capabilities": [],
+    "category": "text",
+    "community": true,
+    "health": {
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "name": "community/vendouple/grok-4.6",
+    "output_modalities": [
+      "text"
+    ],
+    "paid_only": false,
+    "per_user_rpm": null,
+    "pricing": {
+      "completionReasoningTokens": "0.000005",
+      "completionTextTokens": "0.000005",
+      "currency": "pollen",
+      "promptCachedTokens": "0.0000000125",
+      "promptTextTokens": "0.0000025"
+    },
+    "publisher": "OrchidLLM Proxy",
+    "required_safety": [],
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/text",
+      "/text/{prompt}",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "title": "Grok 4.6"
   },
   {
     "added_date": 1790177841000,
@@ -8107,9 +8050,9 @@
     "context_length": 200000,
     "description": "CatGPT answers any question with a short, sarcastic feline reply drawn as a single-panel comic. Based on CatGPT by Tanika Godbole (@missfitcomics).",
     "health": {
-      "requests": 49,
+      "requests": 50,
       "status": "degraded",
-      "success_rate": 91.83673469387756
+      "success_rate": 92
     },
     "input_modalities": [
       "text",
@@ -8160,7 +8103,7 @@
     "context_length": 1000000,
     "description": "email overviewer",
     "health": {
-      "requests": 17,
+      "requests": 18,
       "status": "healthy",
       "success_rate": 100
     },
@@ -8213,7 +8156,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 96
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -8378,7 +8321,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -8488,7 +8431,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -8597,8 +8540,8 @@
     "description": "Lead Agent for PaperTrail Bio: traceable biomedical evidence tables and literature-synthesis plans.",
     "health": {
       "requests": 50,
-      "status": "degraded",
-      "success_rate": 94
+      "status": "healthy",
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -8652,8 +8595,8 @@
     "description": "Lead Agent for ShelfLife: creator-commerce drop planning, audience digests and product-page drafts.",
     "health": {
       "requests": 50,
-      "status": "degraded",
-      "success_rate": 94
+      "status": "healthy",
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -8708,7 +8651,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 98
+      "success_rate": 96
     },
     "input_modalities": [
       "text",
@@ -8763,7 +8706,7 @@
     "health": {
       "requests": 50,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98
     },
     "input_modalities": [
       "text",
@@ -8858,7 +8801,7 @@
     "context_length": 1048576,
     "description": "Get quick help with a programming question or a written logic problem.",
     "health": {
-      "requests": 1047,
+      "requests": 999,
       "status": "healthy",
       "success_rate": 100
     },
@@ -8914,7 +8857,7 @@
     "context_length": 1048576,
     "description": "Use a screenshot alongside code to diagnose a problem and plan the next tool call.",
     "health": {
-      "requests": 71,
+      "requests": 63,
       "status": "healthy",
       "success_rate": 100
     },
@@ -8982,9 +8925,9 @@
     "context_length": 1000000,
     "description": "Work through difficult programming problems with room for extensive code and documentation.",
     "health": {
-      "requests": 275,
+      "requests": 254,
       "status": "healthy",
-      "success_rate": 98.9090909090909
+      "success_rate": 98.81889763779527
     },
     "input_modalities": [
       "text"
@@ -9044,9 +8987,9 @@
     "context_length": 1048576,
     "description": "Write code, inspect screenshots, and call tools to track down a problem.",
     "health": {
-      "requests": 5460,
+      "requests": 6568,
       "status": "healthy",
-      "success_rate": 99.96336996336996
+      "success_rate": 99.81729598051157
     },
     "input_modalities": [
       "text",
@@ -9109,7 +9052,7 @@
     "context_length": 1048576,
     "description": "Test coding, image analysis, and tool use against a fixed model release.",
     "health": {
-      "requests": 8458,
+      "requests": 8991,
       "status": "healthy",
       "success_rate": 100
     },
@@ -9176,9 +9119,9 @@
     "context_length": 1048576,
     "description": "Ask everyday questions about photos, recordings, video, or text at low cost.",
     "health": {
-      "requests": 3714,
+      "requests": 3838,
       "status": "healthy",
-      "success_rate": 99.64997307485191
+      "success_rate": 99.6873371547681
     },
     "input_modalities": [
       "text",
@@ -9249,7 +9192,7 @@
     "context_length": 1048576,
     "description": "Look up recent information on the web and get an answer grounded in the results.",
     "health": {
-      "requests": 225,
+      "requests": 265,
       "status": "healthy",
       "success_rate": 100
     },
@@ -9337,7 +9280,7 @@
     "context_length": 1048576,
     "description": "Find answers in long documents and look up supporting information on the web.",
     "health": {
-      "requests": 19,
+      "requests": 20,
       "status": "healthy",
       "success_rate": 100
     },
@@ -9427,9 +9370,9 @@
     "context_length": 1048576,
     "description": "Investigate detailed questions using long documents, images, and videos together.",
     "health": {
-      "requests": 52,
+      "requests": 41,
       "status": "healthy",
-      "success_rate": 98.07692307692307
+      "success_rate": 97.5609756097561
     },
     "input_modalities": [
       "text",
@@ -9549,7 +9492,7 @@
     "context_length": 1048576,
     "description": "Process large batches of text, images, audio, or video quickly.",
     "health": {
-      "requests": 621,
+      "requests": 649,
       "status": "healthy",
       "success_rate": 100
     },
@@ -9636,7 +9579,7 @@
     "context_length": 1048576,
     "description": "Ask about a recording, image, or video clip and check details with a web search.",
     "health": {
-      "requests": 229,
+      "requests": 230,
       "status": "healthy",
       "success_rate": 100
     },
@@ -9719,7 +9662,7 @@
     "context_length": 1048576,
     "description": "Work through a coding task with quick feedback from screenshots, audio, or video.",
     "health": {
-      "requests": 514,
+      "requests": 461,
       "status": "healthy",
       "success_rate": 100
     },
@@ -9802,7 +9745,7 @@
     "context_length": 1048576,
     "description": "Investigate complex questions using documents, images, recordings, and web search together.",
     "health": {
-      "requests": 35,
+      "requests": 68,
       "status": "healthy",
       "success_rate": 100
     },
@@ -9875,9 +9818,9 @@
     "context_length": 1048576,
     "description": "Plan changes across a large coding project with room for many files in one request.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 9,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -10024,7 +9967,7 @@
     "context_length": 1048576,
     "description": "Multimodal reasoning for coding and tool use, with native web search",
     "health": {
-      "requests": 5,
+      "requests": 4,
       "status": "healthy",
       "success_rate": 100
     },
@@ -10152,9 +10095,9 @@
     "context_length": 262144,
     "description": "Chat about text and images with a compact model whose weights are publicly available.",
     "health": {
-      "requests": 481,
+      "requests": 455,
       "status": "healthy",
-      "success_rate": 99.16839916839916
+      "success_rate": 99.56043956043956
     },
     "input_modalities": [
       "text",
@@ -10220,7 +10163,7 @@
     "context_length": 262144,
     "description": "Adjust the reasoning effort when asking questions about text and images.",
     "health": {
-      "requests": 294,
+      "requests": 220,
       "status": "healthy",
       "success_rate": 100
     },
@@ -10286,9 +10229,9 @@
     "context_length": 262144,
     "description": "Get lower per-token pricing and discounted cached input for long, repetitive prompts about text and images.",
     "health": {
-      "requests": 3489,
+      "requests": 3746,
       "status": "healthy",
-      "success_rate": 99.91401547721411
+      "success_rate": 99.91991457554725
     },
     "input_modalities": [
       "text",
@@ -10506,7 +10449,7 @@
     "context_length": 131072,
     "description": "Inspect images or video clips and call tools based on what they show.",
     "health": {
-      "requests": 8,
+      "requests": 9,
       "status": "healthy",
       "success_rate": 100
     },
@@ -10573,9 +10516,9 @@
     "context_length": 262144,
     "description": "Analyze long passages and use tools to act on what you find.",
     "health": {
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -10695,7 +10638,7 @@
     "context_length": 1048576,
     "description": "Long-context agentic work over text and images",
     "health": {
-      "requests": 11,
+      "requests": 4,
       "status": "down",
       "success_rate": 0
     },
@@ -10897,7 +10840,7 @@
     "context_length": 65536,
     "description": "Choose a category, assign a score, or estimate the chance of a yes answer.",
     "health": {
-      "requests": 378,
+      "requests": 433,
       "status": "down",
       "success_rate": 0
     },
@@ -11029,7 +10972,7 @@
     "context_length": 1048576,
     "description": "Plan changes across many files by reasoning over a large codebase.",
     "health": {
-      "requests": 49,
+      "requests": 53,
       "status": "down",
       "success_rate": 0
     },
@@ -11095,9 +11038,9 @@
     "context_length": 131072,
     "description": "Discuss a written passage, follow up with questions, or ask for a summary.",
     "health": {
-      "requests": 1099,
+      "requests": 2282,
       "status": "healthy",
-      "success_rate": 99.90900818926298
+      "success_rate": 99.95617879053462
     },
     "input_modalities": [
       "text"
@@ -11154,9 +11097,9 @@
     "context_length": 1048576,
     "description": "Ask about images alongside a long document or conversation.",
     "health": {
-      "requests": 188,
+      "requests": 205,
       "status": "healthy",
-      "success_rate": 99.46808510638297
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -11211,7 +11154,7 @@
     "context_length": 131072,
     "description": "Analyze text and images within 128K tokens, without tool calling or structured output.",
     "health": {
-      "requests": 76,
+      "requests": 83,
       "status": "healthy",
       "success_rate": 100
     },
@@ -11271,7 +11214,7 @@
     "context_length": 1048576,
     "description": "Multimodal agent model with a 1M-token context, implicit prompt caching and tool use",
     "health": {
-      "requests": 95,
+      "requests": 358,
       "status": "healthy",
       "success_rate": 100
     },
@@ -11447,9 +11390,9 @@
     "context_length": 1048576,
     "description": "Carry out a multi-step coding task using text, images, and tools.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 4,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -11498,7 +11441,7 @@
     "context_length": 1048576,
     "description": "Adjust the reasoning effort while working on large coding projects with tools.",
     "health": {
-      "requests": 176,
+      "requests": 161,
       "status": "healthy",
       "success_rate": 100
     },
@@ -11556,7 +11499,7 @@
     "context_length": 1048576,
     "description": "Guide a long-running coding task with images alongside a large codebase.",
     "health": {
-      "requests": 3,
+      "requests": 4,
       "status": "healthy",
       "success_rate": 100
     },
@@ -11614,7 +11557,7 @@
     "context_length": 32768,
     "description": "Estimate the probability of each option in a fixed list.",
     "health": {
-      "requests": 160,
+      "requests": 118,
       "status": "healthy",
       "success_rate": 100
     },
@@ -11654,7 +11597,7 @@
     "context_length": 32768,
     "description": "Route requests quickly by estimating how likely each option is to be the right choice.",
     "health": {
-      "requests": 383,
+      "requests": 502,
       "status": "healthy",
       "success_rate": 100
     },
@@ -11702,9 +11645,9 @@
     "context_length": 196608,
     "description": "Debug and refactor code across programming languages, with low-cost tool use for multistep tasks.",
     "health": {
-      "requests": 53,
-      "status": "healthy",
-      "success_rate": 98.11320754716981
+      "requests": 55,
+      "status": "degraded",
+      "success_rate": 94.54545454545455
     },
     "input_modalities": [
       "text"
@@ -11761,7 +11704,7 @@
     "context_length": 524288,
     "description": "Work on a coding project with room for many files and follow-up instructions at once.",
     "health": {
-      "requests": 200,
+      "requests": 209,
       "status": "healthy",
       "success_rate": 100
     },
@@ -11828,9 +11771,9 @@
     "context_length": 1048576,
     "description": "Combine images, tools, and large amounts of code in a single programming task.",
     "health": {
-      "requests": 542,
+      "requests": 321,
       "status": "healthy",
-      "success_rate": 99.2619926199262
+      "success_rate": 99.06542056074767
     },
     "input_modalities": [
       "text",
@@ -11895,7 +11838,7 @@
     "context_length": 1000000,
     "description": "Long-horizon coding across large codebases, with adjustable reasoning and image input.",
     "health": {
-      "requests": 9,
+      "requests": 26,
       "status": "healthy",
       "success_rate": 100
     },
@@ -11957,7 +11900,7 @@
     "context_length": 256000,
     "description": "Write and revise text in multiple languages or ask questions about images.",
     "health": {
-      "requests": 55,
+      "requests": 71,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12014,9 +11957,9 @@
     "context_length": 524288,
     "description": "Combine images, code, and long documents to reason through a task and call tools.",
     "health": {
-      "requests": 179,
+      "requests": 62,
       "status": "healthy",
-      "success_rate": 99.4413407821229
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -12077,7 +12020,7 @@
     "context_length": 128000,
     "description": "Give instructions in plain language to call a function, such as looking up a record.",
     "health": {
-      "requests": 46,
+      "requests": 61,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12143,9 +12086,9 @@
     "context_length": 262144,
     "description": "Match a diagram to its written explanation or ask how an image supports a claim.",
     "health": {
-      "requests": 4228,
+      "requests": 6253,
       "status": "healthy",
-      "success_rate": 99.92904446546831
+      "success_rate": 99.96801535263073
     },
     "input_modalities": [
       "text",
@@ -12214,7 +12157,7 @@
     "context_length": 262000,
     "description": "Investigate multi-step questions about text and images with tools.",
     "health": {
-      "requests": 82,
+      "requests": 159,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12277,9 +12220,9 @@
     "context_length": 262144,
     "description": "Plan a code change, reason through it, and edit the code step by step.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -12340,7 +12283,7 @@
     "context_length": 1048576,
     "description": "Work through programming tasks with images, code, and external tools.",
     "health": {
-      "requests": 17,
+      "requests": 28,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12398,7 +12341,7 @@
     "context_length": 1048576,
     "description": "Use screenshots to guide code changes across a large project.",
     "health": {
-      "requests": 106,
+      "requests": 108,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12457,9 +12400,9 @@
     "context_length": 1048576,
     "description": "Get fast feedback while working across a large codebase with screenshots and tools.",
     "health": {
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -12520,7 +12463,7 @@
     "context_length": 262144,
     "description": "Investigate research questions and programming problems across several rounds of tool use.",
     "health": {
-      "requests": 53,
+      "requests": 54,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12585,9 +12528,9 @@
     "context_length": 262144,
     "description": "Process a high volume of text requests quickly with tool calls and structured results.",
     "health": {
-      "requests": 108,
+      "requests": 86,
       "status": "healthy",
-      "success_rate": 99.07407407407408
+      "success_rate": 98.83720930232558
     },
     "input_modalities": [
       "text"
@@ -12711,7 +12654,7 @@
     "context_length": 128000,
     "description": "Summarize a message, describe a photo, or ask follow-up questions about either.",
     "health": {
-      "requests": 1248,
+      "requests": 1253,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12778,9 +12721,9 @@
     "context_length": 400000,
     "description": "Label messages or extract names quickly and at low cost for simple, high-volume tasks.",
     "health": {
-      "requests": 1012,
+      "requests": 724,
       "status": "healthy",
-      "success_rate": 99.60474308300395
+      "success_rate": 99.4475138121547
     },
     "input_modalities": [
       "text",
@@ -12834,7 +12777,7 @@
     "context_length": 400000,
     "description": "Trace a bug through a codebase and plan a fix across multiple files.",
     "health": {
-      "requests": 37,
+      "requests": 82,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12896,7 +12839,7 @@
     "context_length": 1050000,
     "description": "Weigh evidence from long documents and images to work through difficult questions.",
     "health": {
-      "requests": 145,
+      "requests": 135,
       "status": "healthy",
       "success_rate": 100
     },
@@ -12983,7 +12926,7 @@
     "context_length": 400000,
     "description": "Get a quick explanation of a passage or image, with tool calls when needed.",
     "health": {
-      "requests": 877,
+      "requests": 566,
       "status": "healthy",
       "success_rate": 100
     },
@@ -13041,9 +12984,9 @@
     "context_length": 400000,
     "description": "Get quick, low-cost answers to everyday questions about text or images.",
     "health": {
-      "requests": 59769,
+      "requests": 64331,
       "status": "healthy",
-      "success_rate": 99.94646053974469
+      "success_rate": 99.95492064479022
     },
     "input_modalities": [
       "text",
@@ -13102,7 +13045,7 @@
     "context_length": 1050000,
     "description": "Break a complex question into steps and work through them before reaching an answer.",
     "health": {
-      "requests": 85,
+      "requests": 92,
       "status": "healthy",
       "success_rate": 100
     },
@@ -13187,9 +13130,9 @@
     "context_length": 1050000,
     "description": "Classify screenshots or extract details from images quickly and at low cost.",
     "health": {
-      "requests": 244,
+      "requests": 272,
       "status": "healthy",
-      "success_rate": 99.59016393442623
+      "success_rate": 99.63235294117648
     },
     "input_modalities": [
       "text",
@@ -13359,7 +13302,7 @@
     "context_length": 1050000,
     "description": "Balance reasoning depth and speed when analyzing text and images together.",
     "health": {
-      "requests": 372,
+      "requests": 369,
       "status": "healthy",
       "success_rate": 100
     },
@@ -13441,7 +13384,7 @@
     "context_length": 1050000,
     "description": "Use frontier reasoning to debug complex code and work through visual tasks with tools.",
     "health": {
-      "requests": 3,
+      "requests": 4,
       "status": "healthy",
       "success_rate": 100
     },
@@ -13523,9 +13466,9 @@
     "context_length": 1050000,
     "description": "Handle focused, high-volume tasks efficiently, such as extracting details from messages and images.",
     "health": {
-      "requests": 5625,
+      "requests": 5798,
       "status": "healthy",
-      "success_rate": 99.92888888888889
+      "success_rate": 99.93101069334254
     },
     "input_modalities": [
       "text",
@@ -13604,9 +13547,9 @@
     "context_length": 1050000,
     "description": "Get probabilities and confidence scores for decisions about text.",
     "health": {
-      "requests": 52,
+      "requests": 63,
       "status": "healthy",
-      "success_rate": 96.15384615384616
+      "success_rate": 96.82539682539682
     },
     "input_modalities": [
       "text"
@@ -13674,7 +13617,7 @@
     "context_length": 1050000,
     "description": "Balance reasoning depth and efficiency for complex coding tasks that need several tool calls.",
     "health": {
-      "requests": 229,
+      "requests": 216,
       "status": "healthy",
       "success_rate": 100
     },
@@ -13758,7 +13701,7 @@
     "context_length": 1050000,
     "description": "Get faster responses on demanding coding and tool tasks with reasoning close to the Astra tier.",
     "health": {
-      "requests": 233,
+      "requests": 155,
       "status": "healthy",
       "success_rate": 100
     },
@@ -13842,7 +13785,7 @@
     "context_length": 1050000,
     "description": "Interpret screenshots quickly and use visual reasoning to plan computer tasks.",
     "health": {
-      "requests": 481,
+      "requests": 219,
       "status": "healthy",
       "success_rate": 100
     },
@@ -13923,7 +13866,7 @@
     "context_length": 1050000,
     "description": "Use frontier reasoning for demanding work that takes many rounds of analysis and tool use.",
     "health": {
-      "requests": 118,
+      "requests": 163,
       "status": "healthy",
       "success_rate": 100
     },
@@ -14005,7 +13948,7 @@
     "context_length": 1050000,
     "description": "Write and debug code efficiently, using tools as the work progresses.",
     "health": {
-      "requests": 2302,
+      "requests": 2406,
       "status": "healthy",
       "success_rate": 100
     },
@@ -14166,7 +14109,7 @@
     "context_length": 128000,
     "description": "Ask a question out loud and get the answer in speech or text.",
     "health": {
-      "requests": 172,
+      "requests": 61,
       "status": "healthy",
       "success_rate": 100
     },
@@ -14238,9 +14181,9 @@
     "context_length": 131072,
     "description": "Work through written logic problems with a compact model whose weights are publicly available.",
     "health": {
-      "requests": 2900,
+      "requests": 4946,
       "status": "healthy",
-      "success_rate": 98.6551724137931
+      "success_rate": 99.25192074403559
     },
     "input_modalities": [
       "text"
@@ -14352,7 +14295,7 @@
     "context_length": 128000,
     "description": "Search the web and get a brief answer with sources you can follow.",
     "health": {
-      "requests": 57,
+      "requests": 74,
       "status": "healthy",
       "success_rate": 100
     },
@@ -14417,7 +14360,7 @@
     "community": false,
     "description": "Turn a description of a tune into MIDI notation you can play.",
     "health": {
-      "requests": 52,
+      "requests": 12,
       "status": "healthy",
       "success_rate": 100
     },
@@ -14554,7 +14497,7 @@
     "context_length": 1048576,
     "description": "Trace a software change across long stretches of code and plan its implementation.",
     "health": {
-      "requests": 50,
+      "requests": 55,
       "status": "down",
       "success_rate": 0
     },
@@ -14610,7 +14553,7 @@
     "context_length": 262144,
     "description": "Turn a written description into code or get a quick fix for an existing snippet.",
     "health": {
-      "requests": 35,
+      "requests": 37,
       "status": "healthy",
       "success_rate": 100
     },
@@ -14731,9 +14674,9 @@
     "context_length": 131072,
     "description": "Interpret a chart, a scanned document, or a scene with many visual details.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "down",
+      "success_rate": 0
     },
     "input_modalities": [
       "text",
@@ -14797,7 +14740,7 @@
     "context_length": 131072,
     "description": "Read text in an image, describe a scene, or ask about individual details.",
     "health": {
-      "requests": 21,
+      "requests": 44,
       "status": "healthy",
       "success_rate": 100
     },
@@ -14859,7 +14802,7 @@
     "context_length": 1000000,
     "description": "Analyze images and video quickly and at low cost, with support for tool calls.",
     "health": {
-      "requests": 339,
+      "requests": 315,
       "status": "healthy",
       "success_rate": 100
     },
@@ -15100,7 +15043,7 @@
     "context_length": 1000000,
     "description": "Write code or use tools for everyday tasks involving text and images.",
     "health": {
-      "requests": 481,
+      "requests": 191,
       "status": "healthy",
       "success_rate": 100
     },
@@ -15257,9 +15200,9 @@
     "context_length": 262144,
     "description": "Analyze images or video alongside code and get structured replies for software to use.",
     "health": {
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -15325,7 +15268,7 @@
     "context_length": 1000000,
     "description": "Generate unusually long code or text replies from large inputs, with up to 131,000 tokens of output.",
     "health": {
-      "requests": 209,
+      "requests": 3414,
       "status": "healthy",
       "success_rate": 100
     },
@@ -15394,7 +15337,7 @@
     "context_length": 1000000,
     "description": "Plan and carry out code changes using images or video alongside many files.",
     "health": {
-      "requests": 18,
+      "requests": 30,
       "status": "healthy",
       "success_rate": 100
     },
@@ -15488,9 +15431,9 @@
     "context_length": 1000000,
     "description": "Use a fixed September release for coding tasks that involve tools, images, or video.",
     "health": {
-      "requests": 5,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -15582,9 +15525,9 @@
     "context_length": 32768,
     "description": "Check text for unsafe content to help moderate conversations.",
     "health": {
-      "requests": 1633,
+      "requests": 2707,
       "status": "healthy",
-      "success_rate": 99.87752602571953
+      "success_rate": 99.92611747321757
     },
     "input_modalities": [
       "text"
@@ -15630,7 +15573,7 @@
     "context_length": 1000000,
     "description": "Long-context coding and reasoning over text and images, with tool calling.",
     "health": {
-      "requests": 50,
+      "requests": 41,
       "status": "healthy",
       "success_rate": 100
     },
@@ -15693,7 +15636,7 @@
     "context_length": 1000000,
     "description": "Work across large codebases and use screenshots to reason about programming tasks.",
     "health": {
-      "requests": 91,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -15752,9 +15695,9 @@
     "community": false,
     "description": "Estimate whether a conversation shows the behavior described in a plain-text yes/no question. Respan retains prompts and excludes them from training.",
     "health": {
-      "requests": 458,
+      "requests": 440,
       "status": "healthy",
-      "success_rate": 96.72489082969432
+      "success_rate": 95.68181818181817
     },
     "input_modalities": [
       "text"
@@ -15798,7 +15741,7 @@
     "context_length": 262144,
     "description": "Work through everyday text questions quickly and at low cost.",
     "health": {
-      "requests": 55,
+      "requests": 60,
       "status": "down",
       "success_rate": 0
     },
@@ -15921,9 +15864,9 @@
     "context_length": 1000000,
     "description": "Agentic coding and long-document analysis with image input and tools.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 7,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -16043,7 +15986,7 @@
     "context_length": 4194304,
     "description": "Long-context reasoning over documents, code, and images, with tool calling.",
     "health": {
-      "requests": 9,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16200,7 +16143,7 @@
     "context_length": 524288,
     "description": "Work on large coding tasks at low cost with images alongside the code.",
     "health": {
-      "requests": 398,
+      "requests": 118,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16265,7 +16208,7 @@
     "context_length": 1048576,
     "description": "Plan software changes and call tools at each stage of a coding task.",
     "health": {
-      "requests": 9,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16321,7 +16264,7 @@
     "context_length": 524288,
     "description": "Draw on long collections of text, images, and audio to answer questions or write code.",
     "health": {
-      "requests": 37,
+      "requests": 19,
       "status": "down",
       "success_rate": 0
     },
@@ -16388,7 +16331,7 @@
     "context_length": 1048576,
     "description": "A compact 26.4B-parameter multimodal mixture-of-experts model with 3.4B active parameters and repeated transformer layers. Supports code generation, tool calling, RAG and image-grounded dialogue across a one-million-token context.",
     "health": {
-      "requests": 7,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16513,7 +16456,7 @@
     "context_length": 64000,
     "description": "Get calibrated confidence for choices, scores, and yes/no answers.",
     "health": {
-      "requests": 1093,
+      "requests": 1282,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16556,7 +16499,7 @@
     "context_length": 524288,
     "description": "Compact reasoning for coding and long documents, with tool calling and structured output.",
     "health": {
-      "requests": 2,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16614,9 +16557,9 @@
     "context_length": 65536,
     "description": "Classify or route text by picking an option, assigning a score, or estimating the chance of a yes answer. Inputs may be logged and used for training.",
     "health": {
-      "requests": 6820,
+      "requests": 2846,
       "status": "healthy",
-      "success_rate": 99.94134897360703
+      "success_rate": 99.85945186226283
     },
     "input_modalities": [
       "text"
@@ -16670,7 +16613,7 @@
     "context_length": 262144,
     "description": "Chat about text or images and turn on deeper reasoning when needed.",
     "health": {
-      "requests": 444,
+      "requests": 328,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16729,7 +16672,7 @@
     "context_length": 200000,
     "description": "Compare figures across reports, with images and long documents in the same request.",
     "health": {
-      "requests": 31,
+      "requests": 33,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16787,7 +16730,7 @@
     "context_length": 200000,
     "description": "Analyze source material for research or work through a programming question.",
     "health": {
-      "requests": 47,
+      "requests": 24,
       "status": "healthy",
       "success_rate": 100
     },
@@ -16936,7 +16879,7 @@
     "context_length": 1048576,
     "description": "Write code and plan tool calls using written instructions and images.",
     "health": {
-      "requests": 49,
+      "requests": 53,
       "status": "down",
       "success_rate": 0
     },
@@ -16996,7 +16939,7 @@
     "context_length": 1048576,
     "description": "Get quick feedback on images and code during an interactive programming session.",
     "health": {
-      "requests": 35,
+      "requests": 34,
       "status": "healthy",
       "success_rate": 100
     },
@@ -17057,7 +17000,7 @@
     "context_length": 1048576,
     "description": "Review a large codebase alongside screenshots to reason through possible changes.",
     "health": {
-      "requests": 4,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -17121,7 +17064,7 @@
     "context_length": 1048576,
     "description": "Analyze long documents and call tools with a model whose weights are publicly available.",
     "health": {
-      "requests": 523,
+      "requests": 481,
       "status": "healthy",
       "success_rate": 100
     },
@@ -17179,7 +17122,7 @@
     "context_length": 1048576,
     "description": "Work through extended software engineering tasks with a model that reasons before every answer.",
     "health": {
-      "requests": 160,
+      "requests": 139,
       "status": "healthy",
       "success_rate": 100
     },
@@ -17243,9 +17186,9 @@
     "context_length": 1048576,
     "description": "Analyze images alongside long documents at low cost, with room for a million tokens.",
     "health": {
-      "requests": 2715,
+      "requests": 2954,
       "status": "healthy",
-      "success_rate": 99.92633517495396
+      "success_rate": 99.93229519295869
     },
     "input_modalities": [
       "text",
@@ -17309,7 +17252,7 @@
     "context_length": 1048576,
     "description": "Get quick answers to questions that combine images with long documents or code.",
     "health": {
-      "requests": 7,
+      "requests": 13,
       "status": "healthy",
       "success_rate": 100
     },
@@ -17367,7 +17310,7 @@
     "context_length": 1048576,
     "description": "Multimodal reasoning model for coding, visual understanding and agent workflows.",
     "health": {
-      "requests": 7,
+      "requests": 11,
       "status": "healthy",
       "success_rate": 100
     },
