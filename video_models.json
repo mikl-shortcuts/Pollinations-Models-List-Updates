@@ -12,9 +12,9 @@
     "default_duration": 5,
     "description": "Turn a description or opening image into a 720p clip up to fifteen seconds long.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 10,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -61,7 +61,7 @@
     "default_duration": 5,
     "description": "Draft a five-second silent clip using text or images for the opening and closing frames.",
     "health": {
-      "requests": 103,
+      "requests": 127,
       "status": "healthy",
       "success_rate": 100
     },
@@ -116,9 +116,9 @@
     "default_duration": 5,
     "description": "Turn a description or starting image into a 720p video with sound lasting five, ten, or fifteen seconds.",
     "health": {
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -169,9 +169,9 @@
     "default_duration": 5,
     "description": "Create video with sound using opening and closing images or visual references from pictures and clips.",
     "health": {
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -264,9 +264,9 @@
     "default_duration": 5,
     "description": "Guide a clip with images, video, or audio references and choose whether to include sound.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 4,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -354,9 +354,9 @@
     "default_duration": 5,
     "description": "Create a video up to twenty seconds long with optional sound and control over its opening and closing images.",
     "health": {
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -417,6 +417,111 @@
     ]
   },
   {
+    "added_date": 1796774400000,
+    "aliases": [],
+    "capabilities": [],
+    "category": "video",
+    "community": false,
+    "default_duration": 5,
+    "description": "Video up to twenty seconds long with sound, from text, an opening image, or up to eight reference images, videos and audio clips.",
+    "health": {
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "max_duration": 20,
+    "max_reference_images": 1,
+    "min_duration": 5,
+    "name": "black-forest-labs/flux-3.1-video",
+    "output_modalities": [
+      "video",
+      "audio"
+    ],
+    "paid_only": true,
+    "pricing": {
+      "completionVideoSeconds": "0.06",
+      "currency": "pollen"
+    },
+    "pricing_default_label": "720p",
+    "pricing_dimensions": [
+      {
+        "key": "resolution",
+        "label": "Resolution",
+        "values": {
+          "": "720p",
+          "1080p": "1080p",
+          "1080p_reference": "1080p",
+          "reference": "720p"
+        }
+      },
+      {
+        "key": "references",
+        "label": "References",
+        "values": {
+          "": "None",
+          "1080p": "None",
+          "1080p_reference": "Included",
+          "reference": "Included"
+        }
+      }
+    ],
+    "pricing_variants": [
+      {
+        "description": "Applies when the requested video resolution is 1080p.",
+        "label": "1080p",
+        "name": "1080p",
+        "pricing": {
+          "completionVideoSeconds": "0.11",
+          "currency": "pollen"
+        }
+      },
+      {
+        "description": "Applies when the request includes reference images, videos or audio at 720p.",
+        "label": "720p with references",
+        "name": "reference",
+        "pricing": {
+          "completionVideoSeconds": "0.065",
+          "currency": "pollen"
+        }
+      },
+      {
+        "description": "Applies when the request includes reference images, videos or audio at 1080p.",
+        "label": "1080p with references",
+        "name": "1080p_reference",
+        "pricing": {
+          "completionVideoSeconds": "0.1192",
+          "currency": "pollen"
+        }
+      }
+    ],
+    "publisher": "Black Forest Labs",
+    "resolutions": [
+      "720p",
+      "1080p"
+    ],
+    "supported_endpoints": [
+      "/v1/images/generations",
+      "/image/{prompt}",
+      "/video/{prompt}",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "FLUX 3.1 Video",
+    "video_capabilities": [
+      "start_frame",
+      "reference_images",
+      "reference_videos",
+      "reference_audios",
+      "audio_output"
+    ]
+  },
+  {
     "added_date": 1764806400000,
     "aliases": [
       "seedance-pro"
@@ -427,7 +532,7 @@
     "default_duration": 5,
     "description": "Animate a starting image or describe a short video up to 1080p.",
     "health": {
-      "requests": 126,
+      "requests": 57,
       "status": "healthy",
       "success_rate": 100
     },
@@ -509,9 +614,9 @@
     "default_duration": 5,
     "description": "Create a 720p video with synchronized sound. Guide it with reference images, video, or audio.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 12,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -594,9 +699,9 @@
     "default_duration": 5,
     "description": "Animate opening and closing images into a four- or five-second clip with synchronized sound.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -644,9 +749,9 @@
     "default_duration": 5,
     "description": "Choose opening and closing images for a clip up to ten seconds long with synchronized sound.",
     "health": {
-      "requests": 5,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -825,9 +930,9 @@
     "default_duration": 5,
     "description": "Fast video generation from text, keyframes, and multimodal references with optional audio",
     "health": {
-      "requests": 14,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -984,9 +1089,9 @@
     "default_duration": 5,
     "description": "Create up to 15 seconds of video with synchronized sound at up to 4K, from text or opening and closing images.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -1050,7 +1155,7 @@
     "default_duration": 4,
     "description": "Create a short video from text or opening and closing images, with optional sound.",
     "health": {
-      "requests": 6,
+      "requests": 3,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1121,9 +1226,9 @@
     "community": false,
     "description": "Animate a photo or an illustrated character reference video with a speech audio track.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -1194,9 +1299,9 @@
     "community": false,
     "description": "Animate a photo or an illustrated character reference video with a speech audio track.",
     "health": {
-      "requests": 3,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 17,
+      "status": "degraded",
+      "success_rate": 94.11764705882352
     },
     "input_modalities": [
       "text",
@@ -1268,9 +1373,9 @@
     "default_duration": 5,
     "description": "Create a video from text or an opening image, complete with dialogue, background sounds, and effects.",
     "health": {
-      "requests": 65,
+      "requests": 92,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98.91304347826086
     },
     "input_modalities": [
       "text",
@@ -1407,9 +1512,9 @@
     "default_duration": 5,
     "description": "1080p video from text or start and end frames with optional synchronized audio",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 12,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -1456,7 +1561,7 @@
     "default_duration": 5,
     "description": "Guide a 720p clip with opening and closing images and add synchronized sound.",
     "health": {
-      "requests": 12,
+      "requests": 19,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1562,7 +1667,7 @@
     "default_duration": 6,
     "description": "Fast video up to 4K with synchronized audio and optional start and end frames",
     "health": {
-      "requests": 1,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1733,9 +1838,9 @@
     "default_duration": 5,
     "description": "Turn a description into a five-second clip with synchronized stereo sound.",
     "health": {
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -1816,9 +1921,9 @@
     "default_duration": 5,
     "description": "Guide a video with images, clips, or audio references to create a scene with synchronized sound.",
     "health": {
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 31,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -1916,7 +2021,7 @@
     "default_duration": 5,
     "description": "Quickly turn opening and closing images into a clip up to fifteen seconds long with synchronized sound.",
     "health": {
-      "requests": 6,
+      "requests": 13,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2006,7 +2111,7 @@
     "default_duration": 120,
     "description": "Add sound effects to an existing video that match the action on screen.",
     "health": {
-      "requests": 2,
+      "requests": 28,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2059,7 +2164,7 @@
     "default_duration": 5,
     "description": "Turn a description or opening image into a short 720p or 1080p video.",
     "health": {
-      "requests": 19,
+      "requests": 14,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2127,7 +2232,7 @@
     "default_duration": 5,
     "description": "Dub an existing talking video with supplied speech while preserving the original framing and background.",
     "health": {
-      "requests": 3,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2174,9 +2279,9 @@
     "default_duration": 5,
     "description": "Use reference photos to replace up to two people in a clip of 10 seconds or less while preserving the scene, motion, and soundtrack.",
     "health": {
-      "requests": 7,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -2371,7 +2476,7 @@
     "default_duration": 5,
     "description": "Turn a prompt or starting image into a 720p video up to fifteen seconds long.",
     "health": {
-      "requests": 2,
+      "requests": 3,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2502,7 +2607,7 @@
     "default_duration": 5,
     "description": "Quickly draft a video up to 1080p from text or a starting image.",
     "health": {
-      "requests": 5,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
