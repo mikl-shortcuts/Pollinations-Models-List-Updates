@@ -11,9 +11,10 @@
     "description": "Create a textured 3D object from a written description or a reference image.",
     "flat_rate": true,
     "health": {
-      "requests": 93,
-      "status": "degraded",
-      "success_rate": 81.72043010752688
+      "listed": true,
+      "requests": 19,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -51,7 +52,8 @@
     "description": "Turn one image into a 3D model and choose how much detail to keep.",
     "flat_rate": true,
     "health": {
-      "requests": 16,
+      "listed": true,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -120,6 +122,7 @@
     "description": "Turn one image into a 3D Gaussian splat, a scene made of soft, overlapping points.",
     "flat_rate": true,
     "health": {
+      "listed": true,
       "requests": 1,
       "status": "healthy",
       "success_rate": 100
@@ -144,6 +147,72 @@
     "title": "Asset Harvester"
   },
   {
+    "added_date": 1796860800000,
+    "aliases": [],
+    "capabilities": [],
+    "category": "3d",
+    "community": false,
+    "description": "Turn one image into a textured 3D mesh in GLB format.",
+    "flat_rate": true,
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "image"
+    ],
+    "max_reference_images": 1,
+    "name": "stability-ai/sf3d",
+    "output_modalities": [
+      "3d"
+    ],
+    "paid_only": true,
+    "pricing": {
+      "completionImageTokens": "0.07",
+      "currency": "pollen"
+    },
+    "publisher": "Stability AI",
+    "supported_endpoints": [
+      "/3d/{prompt}"
+    ],
+    "title": "Stable Fast 3D"
+  },
+  {
+    "added_date": 1796860800000,
+    "aliases": [],
+    "capabilities": [],
+    "category": "3d",
+    "community": false,
+    "description": "Reconstruct a GLB mesh with vertex colors from one image.",
+    "flat_rate": true,
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "image"
+    ],
+    "max_reference_images": 1,
+    "name": "stability-ai/triposr",
+    "output_modalities": [
+      "3d"
+    ],
+    "paid_only": true,
+    "pricing": {
+      "completionImageTokens": "0.07",
+      "currency": "pollen"
+    },
+    "publisher": "Stability AI",
+    "supported_endpoints": [
+      "/3d/{prompt}"
+    ],
+    "title": "TripoSR"
+  },
+  {
     "added_date": 1790380800000,
     "aliases": [],
     "alpha": true,
@@ -153,9 +222,10 @@
     "description": "Describe an object to create a 3D mesh with materials that catch and reflect light.",
     "flat_rate": true,
     "health": {
-      "requests": 10,
-      "status": "healthy",
-      "success_rate": 100
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
