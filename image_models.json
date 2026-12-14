@@ -13,9 +13,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -55,9 +55,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 21,
+      "requests": 56,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 98.21428571428571
     },
     "input_modalities": [
       "text",
@@ -93,7 +93,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 137,
+      "requests": 172,
       "status": "healthy",
       "success_rate": 100
     },
@@ -168,9 +168,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -232,7 +232,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 30,
+      "requests": 115,
       "status": "healthy",
       "success_rate": 100
     },
@@ -278,7 +278,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 478,
+      "requests": 398,
       "status": "healthy",
       "success_rate": 100
     },
@@ -318,9 +318,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 25348,
+      "requests": 22816,
       "status": "healthy",
-      "success_rate": 99.99210983115039
+      "success_rate": 99.99561711079944
     },
     "input_modalities": [
       "text"
@@ -354,7 +354,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 39,
+      "requests": 101,
       "status": "healthy",
       "success_rate": 100
     },
@@ -391,7 +391,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 71,
+      "requests": 99,
       "status": "healthy",
       "success_rate": 100
     },
@@ -441,9 +441,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 3323,
+      "requests": 4266,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 99.97655883731834
     },
     "input_modalities": [
       "text",
@@ -540,7 +540,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 40,
+      "requests": 41,
       "status": "healthy",
       "success_rate": 100
     },
@@ -601,7 +601,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 64,
+      "requests": 499,
       "status": "healthy",
       "success_rate": 100
     },
@@ -669,9 +669,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 13,
+      "status": "degraded",
+      "success_rate": 92.3076923076923
     },
     "input_modalities": [
       "text",
@@ -718,7 +718,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 11,
+      "requests": 3,
       "status": "healthy",
       "success_rate": 100
     },
@@ -756,7 +756,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 116,
+      "requests": 423,
       "status": "healthy",
       "success_rate": 100
     },
@@ -865,7 +865,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 46,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1853,7 +1853,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 5,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2144,6 +2144,48 @@
     "title": "Lightning Image Turbo"
   },
   {
+    "added_date": 1791724308000,
+    "aliases": [
+      "tomdacatto/gpt-image-2.5-flare"
+    ],
+    "alpha": true,
+    "brand_url": "https://ai.tomdacat.com/",
+    "capabilities": [],
+    "category": "image",
+    "community": true,
+    "flat_rate": true,
+    "health": {
+      "listed": true,
+      "requests": 30,
+      "status": "degraded",
+      "success_rate": 86.66666666666667
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "name": "community/tomdacatto/gpt-image-2.5-flare",
+    "output_modalities": [
+      "image"
+    ],
+    "paid_only": false,
+    "per_user_rpm": null,
+    "pricing": {
+      "completionImageTokens": "0.25",
+      "currency": "pollen"
+    },
+    "publisher": "TomdacatAI",
+    "required_safety": [],
+    "supported_endpoints": [
+      "/v1/images/generations",
+      "/image/{prompt}",
+      "/v1/images/edits",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "GPT Image 2.5 flare"
+  },
+  {
     "added_date": 1795024825000,
     "aliases": [
       "tomdacatto/grok-imagine-2"
@@ -2238,7 +2280,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 15,
+      "requests": 23,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2277,7 +2319,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 104,
+      "requests": 89,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2320,7 +2362,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 28,
+      "requests": 29,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2365,7 +2407,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 30,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2411,7 +2453,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 133,
+      "requests": 93,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2453,7 +2495,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 245,
+      "requests": 386,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2495,9 +2537,9 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 100,
+      "requests": 156,
       "status": "degraded",
-      "success_rate": 92
+      "success_rate": 94.87179487179486
     },
     "input_modalities": [
       "text",
@@ -2537,9 +2579,9 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 2,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
@@ -2632,9 +2674,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -2704,9 +2746,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -2796,7 +2838,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 1,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2831,7 +2873,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 28,
+      "requests": 51,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2874,7 +2916,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 102,
+      "requests": 69,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2915,9 +2957,9 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 134,
+      "requests": 153,
       "status": "healthy",
-      "success_rate": 98.50746268656717
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -2956,9 +2998,9 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 761,
+      "requests": 836,
       "status": "healthy",
-      "success_rate": 99.73718791064388
+      "success_rate": 99.76076555023924
     },
     "input_modalities": [
       "text",
@@ -2999,7 +3041,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 49,
+      "requests": 11,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3167,9 +3209,9 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 178,
+      "requests": 85,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 95.29411764705881
     },
     "input_modalities": [
       "text",
@@ -3212,7 +3254,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 15,
+      "requests": 3,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3256,7 +3298,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 312,
+      "requests": 92,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3297,9 +3339,9 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 565,
+      "requests": 287,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 99.65156794425087
     },
     "input_modalities": [
       "text",
@@ -3338,7 +3380,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 107,
+      "requests": 35,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3379,7 +3421,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 21,
+      "requests": 22,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3457,7 +3499,7 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 112,
+      "requests": 106,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3528,7 +3570,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 989,
+      "requests": 1137,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3568,7 +3610,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 25,
+      "requests": 13,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3607,7 +3649,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 9,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3699,9 +3741,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -3759,7 +3801,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 1,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3825,7 +3867,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 2,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3863,9 +3905,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 5,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -3973,7 +4015,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 1,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4018,9 +4060,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -4116,9 +4158,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 2,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -4196,9 +4238,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 10490,
+      "requests": 11497,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 99.99130207880317
     },
     "input_modalities": [
       "text"
@@ -4235,7 +4277,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 37,
+      "requests": 8,
       "status": "healthy",
       "success_rate": 100
     },
@@ -4276,7 +4318,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 6,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
