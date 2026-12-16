@@ -12,9 +12,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 19,
+      "requests": 127,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 99.21259842519686
     },
     "input_modalities": [
       "text",
@@ -53,9 +53,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "image"
@@ -123,9 +123,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "image"
@@ -147,6 +147,150 @@
     "title": "Asset Harvester"
   },
   {
+    "added_date": 1797292800000,
+    "aliases": [],
+    "capabilities": [],
+    "category": "3d",
+    "community": false,
+    "description": "Build a procedural mesh from text or one reference image.",
+    "flat_rate": true,
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_reference_images": 1,
+    "name": "sandflow/dust-v1-9b",
+    "output_modalities": [
+      "3d"
+    ],
+    "paid_only": false,
+    "per_user_rpm": 1,
+    "pricing": {
+      "currency": "pollen"
+    },
+    "publisher": "Sandflow",
+    "supported_endpoints": [
+      "/3d/{prompt}",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "Dust 9B"
+  },
+  {
+    "added_date": 1797292800000,
+    "aliases": [],
+    "capabilities": [],
+    "category": "3d",
+    "community": false,
+    "description": "Create a GLB from text or one image at free effort.",
+    "flat_rate": true,
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_reference_images": 1,
+    "name": "sandflow/sand3d-instant-v1",
+    "output_modalities": [
+      "3d"
+    ],
+    "paid_only": false,
+    "per_user_rpm": 1,
+    "pricing": {
+      "currency": "pollen"
+    },
+    "publisher": "Sandflow",
+    "supported_endpoints": [
+      "/3d/{prompt}",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "Sand3D Instant"
+  },
+  {
+    "added_date": 1797292800000,
+    "aliases": [],
+    "capabilities": [],
+    "category": "3d",
+    "community": false,
+    "description": "Guide a mesh with text and up to four images. Cost varies with usage.",
+    "flat_rate": false,
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_reference_images": 4,
+    "name": "sandflow/sand3d-instant-v1:paid",
+    "output_modalities": [
+      "3d"
+    ],
+    "paid_only": true,
+    "per_user_rpm": 2,
+    "pricing": {
+      "currency": "pollen"
+    },
+    "publisher": "Sandflow",
+    "supported_endpoints": [
+      "/3d/{prompt}",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "Sand3D Instant (Paid)"
+  },
+  {
+    "added_date": 1797292800000,
+    "aliases": [],
+    "capabilities": [],
+    "category": "3d",
+    "community": false,
+    "description": "Iteratively refine a 3D object from text or reference images. Cost varies with usage.",
+    "flat_rate": false,
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_reference_images": 4,
+    "name": "sandflow/sand3d-object-v1",
+    "output_modalities": [
+      "3d"
+    ],
+    "paid_only": true,
+    "per_user_rpm": 2,
+    "pricing": {
+      "currency": "pollen"
+    },
+    "publisher": "Sandflow",
+    "supported_endpoints": [
+      "/3d/{prompt}",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "Sand3D Object"
+  },
+  {
     "added_date": 1796860800000,
     "aliases": [],
     "capabilities": [],
@@ -156,9 +300,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "image"
@@ -189,9 +333,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "image"
