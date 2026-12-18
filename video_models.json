@@ -72,13 +72,13 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Make sound-synced clips up to 15 seconds from text, frames, or references.",
+    "description": "Make sound-synced clips up to 15 seconds from text, frames, or references; edit a clip at its own length or extend it (extend returns only the new part).",
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 5,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -151,6 +151,12 @@
       "reference_images",
       "reference_videos",
       "reference_audios"
+    ],
+    "video_tasks": [
+      "auto",
+      "reference",
+      "edit",
+      "extend"
     ]
   },
   {
@@ -168,11 +174,11 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Faster sound-synced clips up to 30 seconds from text, frames, or references.",
+    "description": "Faster sound-synced clips up to 30 seconds from text, frames, or references; edit a clip at its own length or extend it (extend returns only the new part).",
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 27,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -247,6 +253,12 @@
       "reference_images",
       "reference_videos",
       "reference_audios"
+    ],
+    "video_tasks": [
+      "auto",
+      "reference",
+      "edit",
+      "extend"
     ]
   },
   {
@@ -265,18 +277,21 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Draft a five-second silent clip using text or images for the opening and closing frames.",
+    "description": "Draft a five-second silent clip using text or images for the opening and closing frames, or restyle the first five seconds of a video.",
+    "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 227,
+      "requests": 193,
       "status": "healthy",
       "success_rate": 100
     },
     "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
     ],
     "max_duration": 5,
+    "max_reference_videos": 1,
     "min_duration": 5,
     "name": "alibaba/wan-2.2-fast",
     "output_modalities": [
@@ -287,6 +302,28 @@
       "completionVideoSeconds": "0.01",
       "currency": "pollen"
     },
+    "pricing_default_label": "Text/image",
+    "pricing_dimensions": [
+      {
+        "key": "input",
+        "label": "Input",
+        "values": {
+          "": "Text/image",
+          "video_in": "Video"
+        }
+      }
+    ],
+    "pricing_variants": [
+      {
+        "description": "Applies when task_type=edit restyles a reference video.",
+        "label": "Video edit",
+        "name": "video_in",
+        "pricing": {
+          "completionVideoSeconds": "0.04",
+          "currency": "pollen"
+        }
+      }
+    ],
     "publisher": "Alibaba",
     "resolutions": [
       "480p"
@@ -301,7 +338,11 @@
     "title": "Wan 2.2",
     "video_capabilities": [
       "start_frame",
-      "end_frame"
+      "end_frame",
+      "reference_videos"
+    ],
+    "video_tasks": [
+      "edit"
     ]
   },
   {
@@ -384,13 +425,13 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Create videos with sound up to 15 seconds long from text or keyframes. With reference images or videos, the limit is 10 seconds.",
+    "description": "Create videos with sound up to 15 seconds long from text or keyframes. With reference images or videos, the limit is 10 seconds. Edits a 2-10 second clip at its own length, or extends it and returns the whole clip, with duration as the total length.",
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -441,7 +482,7 @@
         }
       },
       {
-        "description": "Applies to 1080p requests with an input image.",
+        "description": "Applies to 1080p requests with an input image or task_type=extend.",
         "label": "1080p image-to-video",
         "name": "1080p_image",
         "pricing": {
@@ -469,6 +510,12 @@
       "audio_output",
       "reference_images",
       "reference_videos"
+    ],
+    "video_tasks": [
+      "auto",
+      "reference",
+      "edit",
+      "extend"
     ]
   },
   {
@@ -496,7 +543,7 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 21,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -673,7 +720,7 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Video up to twenty seconds long with sound, from text, an opening image, or up to eight reference images, videos and audio clips.",
+    "description": "Video up to twenty seconds long with sound, from text, an opening image, or up to eight reference images, videos and audio clips. To edit a clip, pass it as a reference video and describe the change.",
     "frame_conflicts": "all",
     "health": {
       "listed": true,
@@ -792,7 +839,7 @@
     "description": "Animate a starting image or describe a short video up to 1080p.",
     "health": {
       "listed": true,
-      "requests": 138,
+      "requests": 155,
       "status": "healthy",
       "success_rate": 100
     },
@@ -976,11 +1023,16 @@
       "3:4",
       "21:9"
     ],
+    "audio_input_constraints": {
+      "max_total_seconds": 15,
+      "requires_reference_visual": true
+    },
     "capabilities": [],
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Animate opening and closing images into a four- or five-second clip with synchronized sound.",
+    "description": "Animate opening and closing images into a four- or five-second clip with synchronized sound, or guide it with reference images, videos and audio.",
+    "frame_conflicts": "images",
     "health": {
       "listed": true,
       "requests": 0,
@@ -989,9 +1041,14 @@
     },
     "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video",
+      "audio"
     ],
     "max_duration": 5,
+    "max_reference_audios": 3,
+    "max_reference_images": 9,
+    "max_reference_videos": 3,
     "min_duration": 4,
     "name": "bytedance/seedance-2.0-fast",
     "output_modalities": [
@@ -1003,6 +1060,36 @@
       "completionVideoSeconds": "0.07",
       "currency": "pollen"
     },
+    "pricing_default_label": "480p",
+    "pricing_dimensions": [
+      {
+        "key": "resolution",
+        "label": "Resolution",
+        "values": {
+          "": "480p",
+          "video_in": "480p"
+        }
+      },
+      {
+        "key": "reference_video",
+        "label": "Video input",
+        "values": {
+          "": "No",
+          "video_in": "Yes"
+        }
+      }
+    ],
+    "pricing_variants": [
+      {
+        "description": "Applies when the request includes a reference video input.",
+        "label": "480p with reference video",
+        "name": "video_in",
+        "pricing": {
+          "completionVideoSeconds": "0.08",
+          "currency": "pollen"
+        }
+      }
+    ],
     "publisher": "ByteDance",
     "resolutions": [
       "480p"
@@ -1018,7 +1105,10 @@
     "video_capabilities": [
       "start_frame",
       "end_frame",
-      "audio_output"
+      "audio_output",
+      "reference_images",
+      "reference_videos",
+      "reference_audios"
     ]
   },
   {
@@ -1034,11 +1124,16 @@
       "3:4",
       "21:9"
     ],
+    "audio_input_constraints": {
+      "max_total_seconds": 15,
+      "requires_reference_visual": true
+    },
     "capabilities": [],
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Choose opening and closing images for a clip up to ten seconds long with synchronized sound.",
+    "description": "Choose opening and closing images for a clip up to ten seconds long with synchronized sound, or guide it with reference images, videos and audio.",
+    "frame_conflicts": "images",
     "health": {
       "listed": true,
       "requests": 0,
@@ -1047,9 +1142,14 @@
     },
     "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video",
+      "audio"
     ],
     "max_duration": 10,
+    "max_reference_audios": 3,
+    "max_reference_images": 9,
+    "max_reference_videos": 3,
     "min_duration": 4,
     "name": "bytedance/seedance-2.0-mini",
     "output_modalities": [
@@ -1068,7 +1168,19 @@
         "label": "Resolution",
         "values": {
           "": "720p",
-          "480p": "480p"
+          "480p": "480p",
+          "video_in_480p": "480p",
+          "video_in_720p": "720p"
+        }
+      },
+      {
+        "key": "reference_video",
+        "label": "Video input",
+        "values": {
+          "": "No",
+          "480p": "No",
+          "video_in_480p": "Yes",
+          "video_in_720p": "Yes"
         }
       }
     ],
@@ -1079,6 +1191,24 @@
         "name": "480p",
         "pricing": {
           "completionVideoSeconds": "0.04",
+          "currency": "pollen"
+        }
+      },
+      {
+        "description": "Applies when the request includes a reference video input at 480p.",
+        "label": "480p with reference video",
+        "name": "video_in_480p",
+        "pricing": {
+          "completionVideoSeconds": "0.05",
+          "currency": "pollen"
+        }
+      },
+      {
+        "description": "Applies when the request includes a reference video input at 720p.",
+        "label": "720p with reference video",
+        "name": "video_in_720p",
+        "pricing": {
+          "completionVideoSeconds": "0.11",
           "currency": "pollen"
         }
       }
@@ -1099,7 +1229,10 @@
     "video_capabilities": [
       "start_frame",
       "end_frame",
-      "audio_output"
+      "audio_output",
+      "reference_images",
+      "reference_videos",
+      "reference_audios"
     ]
   },
   {
@@ -1127,7 +1260,7 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 4,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1243,13 +1376,13 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Fast video generation from text, keyframes, and multimodal references with optional audio",
+    "description": "Fast video generation from text, keyframes, and multimodal references with optional audio; edits keep the source length, and extensions return the source with the new part",
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 3,
-      "status": "down",
-      "success_rate": 66.66666666666666
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -1341,6 +1474,12 @@
       "reference_videos",
       "reference_audios",
       "audio_output"
+    ],
+    "video_tasks": [
+      "auto",
+      "reference",
+      "edit",
+      "extend"
     ]
   },
   {
@@ -1354,7 +1493,8 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Create up to 15 seconds of video with synchronized sound at up to 4K, from text or opening and closing images.",
+    "description": "Create up to 15 seconds of video with synchronized sound at up to 4K, from text, opening and closing images, or reference images and clips; edit a clip at its own length or extend it (extend returns the clip with the new part appended).",
+    "frame_conflicts": "all",
     "health": {
       "listed": true,
       "requests": 0,
@@ -1363,9 +1503,12 @@
     },
     "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
     ],
     "max_duration": 15,
+    "max_reference_images": 6,
+    "max_reference_videos": 3,
     "min_duration": 3,
     "name": "google/gemini-omni-1.2-flash",
     "output_modalities": [
@@ -1376,8 +1519,10 @@
       "completionTextTokens": "0.000009",
       "completionVideoTokens": "0.000012",
       "currency": "pollen",
+      "promptAudioTokens": "0.0000015",
       "promptImageTokens": "0.0000015",
-      "promptTextTokens": "0.0000015"
+      "promptTextTokens": "0.0000015",
+      "promptVideoTokens": "0.0000015"
     },
     "publisher": "Google",
     "resolutions": [
@@ -1397,7 +1542,14 @@
     "video_capabilities": [
       "start_frame",
       "end_frame",
-      "audio_output"
+      "audio_output",
+      "reference_images",
+      "reference_videos"
+    ],
+    "video_tasks": [
+      "reference",
+      "edit",
+      "extend"
     ]
   },
   {
@@ -1503,7 +1655,7 @@
     "frame_conflicts": "images",
     "health": {
       "listed": true,
-      "requests": 16,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1583,7 +1735,7 @@
     "frame_conflicts": "images",
     "health": {
       "listed": true,
-      "requests": 2,
+      "requests": 5,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1667,7 +1819,7 @@
     "description": "Create a video from text or an opening image, complete with dialogue, background sounds, and effects.",
     "health": {
       "listed": true,
-      "requests": 60,
+      "requests": 61,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1926,7 +2078,7 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Fast 720p video from text or a starting image with synchronized native audio.",
+    "description": "Fast 720p video from text, a starting image or reference media with synchronized native audio; edits a 3-20 second source video.",
     "health": {
       "listed": true,
       "requests": 0,
@@ -1935,9 +2087,12 @@
     },
     "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
     ],
     "max_duration": 20,
+    "max_reference_images": 10,
+    "max_reference_videos": 5,
     "min_duration": 3,
     "name": "kwaivgi/kling-v4.0-flash",
     "output_modalities": [
@@ -1949,6 +2104,28 @@
       "completionVideoSeconds": "0.094",
       "currency": "pollen"
     },
+    "pricing_default_label": "720p",
+    "pricing_dimensions": [
+      {
+        "key": "reference_video",
+        "label": "Video input",
+        "values": {
+          "": "No",
+          "video_in": "Yes"
+        }
+      }
+    ],
+    "pricing_variants": [
+      {
+        "description": "Applies with a source or reference video. Billed on output seconds plus the longer of the input and output.",
+        "label": "720p with video input",
+        "name": "video_in",
+        "pricing": {
+          "completionVideoSeconds": "0.063",
+          "currency": "pollen"
+        }
+      }
+    ],
     "publisher": "Kuaishou",
     "resolutions": [
       "720p"
@@ -1963,7 +2140,13 @@
     "title": "Kling 4.0 Flash",
     "video_capabilities": [
       "start_frame",
-      "audio_output"
+      "audio_output",
+      "reference_images",
+      "reference_videos"
+    ],
+    "video_tasks": [
+      "reference",
+      "edit"
     ]
   },
   {
@@ -1990,7 +2173,7 @@
     "description": "Fast video up to 4K with synchronized audio and optional start and end frames",
     "health": {
       "listed": true,
-      "requests": 1,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2168,7 +2351,8 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Create a video up to thirty seconds long, with sound and dialogue, from text or an opening image.",
+    "description": "Create a video up to thirty seconds long, with sound and dialogue, from text, an opening image or reference media; edits a source video (5 seconds unless duration is set) or extends it, returning only the new part.",
+    "frame_conflicts": "all",
     "health": {
       "listed": true,
       "requests": 0,
@@ -2177,9 +2361,14 @@
     },
     "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video",
+      "audio"
     ],
     "max_duration": 30,
+    "max_reference_audios": 5,
+    "max_reference_images": 20,
+    "max_reference_videos": 5,
     "min_duration": 4,
     "name": "meta/muse-video-2",
     "output_modalities": [
@@ -2190,7 +2379,8 @@
     "per_user_rpm": 2,
     "pricing": {
       "completionVideoSeconds": "0.04",
-      "currency": "pollen"
+      "currency": "pollen",
+      "promptVideoSeconds": "0.04"
     },
     "publisher": "Meta",
     "resolutions": [
@@ -2206,7 +2396,15 @@
     "title": "Muse Video 2",
     "video_capabilities": [
       "start_frame",
-      "audio_output"
+      "audio_output",
+      "reference_images",
+      "reference_videos",
+      "reference_audios"
+    ],
+    "video_tasks": [
+      "reference",
+      "edit",
+      "extend"
     ]
   },
   {
@@ -2318,13 +2516,13 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Guide a video with images, clips, or audio references to create a scene with synchronized sound.",
+    "description": "Guide a video with images, clips, or audio references to create a scene with synchronized sound; extends a source video, returning it with the new footage appended.",
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 6,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -2406,6 +2604,10 @@
       "reference_images",
       "reference_videos",
       "reference_audios"
+    ],
+    "video_tasks": [
+      "reference",
+      "extend"
     ]
   },
   {
@@ -2424,22 +2626,31 @@
       "3:4",
       "9:16"
     ],
+    "audio_input_constraints": {
+      "max_seconds": 15,
+      "max_total_seconds": 15,
+      "min_seconds": 2
+    },
     "capabilities": [],
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Quickly turn opening and closing images into a clip up to fifteen seconds long with synchronized sound.",
+    "description": "Quickly turn opening and closing images or reference media into a clip up to fifteen seconds long with synchronized sound; extends a source video, returning it with the new footage appended.",
+    "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 13,
+      "requests": 12,
       "status": "healthy",
       "success_rate": 100
     },
     "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video",
+      "audio"
     ],
     "max_duration": 15,
+    "max_reference_audios": 3,
     "min_duration": 5,
     "name": "minimax/minimax-h3-max-turbo",
     "output_modalities": [
@@ -2508,7 +2719,14 @@
     "video_capabilities": [
       "start_frame",
       "end_frame",
-      "audio_output"
+      "audio_output",
+      "reference_images",
+      "reference_videos",
+      "reference_audios"
+    ],
+    "video_tasks": [
+      "reference",
+      "extend"
     ]
   },
   {
@@ -2522,7 +2740,7 @@
     "description": "Add sound effects to an existing video that match the action on screen.",
     "health": {
       "listed": true,
-      "requests": 2,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2583,7 +2801,7 @@
     "description": "Turn a description or opening image into a short 720p or 1080p video.",
     "health": {
       "listed": true,
-      "requests": 11,
+      "requests": 13,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2704,9 +2922,9 @@
     "description": "Use photos to replace up to two people in a clip of 10 seconds or less. The result keeps the original length, scene, motion and soundtrack.",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -2811,9 +3029,9 @@
     "description": "Upscale a clip to 4K while preserving its length, aspect ratio and audio. Optionally increase the frame rate to 60 fps.",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 3,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "video"
@@ -2908,18 +3126,21 @@
     "category": "video",
     "community": false,
     "default_duration": 5,
-    "description": "Turn a prompt or starting image into a 720p video up to fifteen seconds long.",
+    "description": "Turn a prompt or starting image into a 720p video up to fifteen seconds long, or edit a clip of up to 8.7 seconds at its own length.",
+    "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 5,
+      "requests": 4,
       "status": "healthy",
       "success_rate": 100
     },
     "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
     ],
     "max_duration": 15,
+    "max_reference_videos": 1,
     "min_duration": 1,
     "name": "x-ai/grok-imagine-video",
     "output_modalities": [
@@ -2930,6 +3151,28 @@
       "completionVideoSeconds": "0.07",
       "currency": "pollen"
     },
+    "pricing_default_label": "720p",
+    "pricing_dimensions": [
+      {
+        "key": "task",
+        "label": "Task",
+        "values": {
+          "": "Generate",
+          "edit": "Edit"
+        }
+      }
+    ],
+    "pricing_variants": [
+      {
+        "description": "Applies when task_type=edit changes a source video.",
+        "label": "Video edit",
+        "name": "edit",
+        "pricing": {
+          "completionVideoSeconds": "0.05",
+          "currency": "pollen"
+        }
+      }
+    ],
     "publisher": "xAI",
     "resolutions": [
       "720p"
@@ -2943,7 +3186,11 @@
     ],
     "title": "Grok Video Pro",
     "video_capabilities": [
-      "start_frame"
+      "start_frame",
+      "reference_videos"
+    ],
+    "video_tasks": [
+      "edit"
     ]
   },
   {
@@ -3056,7 +3303,7 @@
     "description": "Quickly draft a video up to 1080p from text or a starting image.",
     "health": {
       "listed": true,
-      "requests": 28,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
