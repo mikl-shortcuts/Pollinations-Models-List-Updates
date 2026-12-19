@@ -76,9 +76,9 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 3,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -178,7 +178,7 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 6,
+      "requests": 54,
       "status": "healthy",
       "success_rate": 100
     },
@@ -368,9 +368,9 @@
     "description": "Turn a description or starting image into a 720p video with sound lasting five, ten, or fifteen seconds.",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 3,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -543,9 +543,9 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -642,9 +642,9 @@
     "description": "Create a video up to twenty seconds long with optional sound and control over its opening and closing images.",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 3,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -724,7 +724,7 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 6,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -839,7 +839,7 @@
     "description": "Animate a starting image or describe a short video up to 1080p.",
     "health": {
       "listed": true,
-      "requests": 155,
+      "requests": 111,
       "status": "healthy",
       "success_rate": 100
     },
@@ -934,9 +934,9 @@
     "frame_conflicts": "images",
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "down",
-      "success_rate": 50
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -1136,9 +1136,9 @@
     "frame_conflicts": "images",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 2,
+      "status": "down",
+      "success_rate": 0
     },
     "input_modalities": [
       "text",
@@ -1260,9 +1260,9 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -1380,9 +1380,9 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -1474,6 +1474,129 @@
       "reference_videos",
       "reference_audios",
       "audio_output"
+    ],
+    "video_tasks": [
+      "auto",
+      "reference",
+      "edit",
+      "extend"
+    ]
+  },
+  {
+    "added_date": 1797552000000,
+    "aliases": [
+      "seedance-2.6"
+    ],
+    "aspect_ratios": [
+      "16:9",
+      "9:16",
+      "1:1",
+      "4:3",
+      "3:4",
+      "21:9"
+    ],
+    "capabilities": [],
+    "category": "video",
+    "community": false,
+    "default_duration": 5,
+    "description": "Create a video up to thirty seconds long, with synchronized sound, from text, opening and closing images or reference media; edits a source video or extends it. With a reference video and an automatic aspect ratio, the model chooses the clip length.",
+    "frame_conflicts": "all",
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "max_duration": 30,
+    "min_duration": 4,
+    "name": "bytedance/seedance-2.6",
+    "output_modalities": [
+      "video",
+      "audio"
+    ],
+    "paid_only": true,
+    "pricing": {
+      "completionVideoTokens": "0.0000117",
+      "currency": "pollen"
+    },
+    "pricing_default_label": "720p",
+    "pricing_dimensions": [
+      {
+        "key": "resolution",
+        "label": "Resolution",
+        "values": {
+          "": "720p",
+          "1080p": "1080p",
+          "video_in_1080p": "1080p",
+          "video_in_720p": "720p"
+        }
+      },
+      {
+        "key": "reference_video",
+        "label": "Video input",
+        "values": {
+          "": "No",
+          "1080p": "No",
+          "video_in_1080p": "Yes",
+          "video_in_720p": "Yes"
+        }
+      }
+    ],
+    "pricing_variants": [
+      {
+        "description": "Applies when the requested video resolution is 1080p.",
+        "label": "1080p",
+        "name": "1080p",
+        "pricing": {
+          "completionVideoTokens": "0.0000128",
+          "currency": "pollen"
+        }
+      },
+      {
+        "description": "Applies when the request includes a reference video input at 720p.",
+        "label": "720p with reference video",
+        "name": "video_in_720p",
+        "pricing": {
+          "completionVideoTokens": "0.000007",
+          "currency": "pollen"
+        }
+      },
+      {
+        "description": "Applies when the request includes a reference video input at 1080p.",
+        "label": "1080p with reference video",
+        "name": "video_in_1080p",
+        "pricing": {
+          "completionVideoTokens": "0.0000077",
+          "currency": "pollen"
+        }
+      }
+    ],
+    "publisher": "ByteDance",
+    "resolutions": [
+      "720p",
+      "1080p"
+    ],
+    "supported_endpoints": [
+      "/v1/images/generations",
+      "/image/{prompt}",
+      "/video/{prompt}",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "Seedance 2.6",
+    "video_capabilities": [
+      "start_frame",
+      "end_frame",
+      "audio_output",
+      "reference_images",
+      "reference_videos",
+      "reference_audios"
     ],
     "video_tasks": [
       "auto",
@@ -1579,7 +1702,7 @@
     "description": "Create a short video from text or opening and closing images, with optional sound.",
     "health": {
       "listed": true,
-      "requests": 3,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1655,9 +1778,9 @@
     "frame_conflicts": "images",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -1735,7 +1858,7 @@
     "frame_conflicts": "images",
     "health": {
       "listed": true,
-      "requests": 5,
+      "requests": 6,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1819,7 +1942,7 @@
     "description": "Create a video from text or an opening image, complete with dialogue, background sounds, and effects.",
     "health": {
       "listed": true,
-      "requests": 61,
+      "requests": 55,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1970,9 +2093,9 @@
     "description": "1080p video from text or start and end frames with optional synchronized audio",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -2081,9 +2204,9 @@
     "description": "Fast 720p video from text, a starting image or reference media with synchronized native audio; edits a 3-20 second source video.",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 4,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -2173,7 +2296,7 @@
     "description": "Fast video up to 4K with synchronized audio and optional start and end frames",
     "health": {
       "listed": true,
-      "requests": 2,
+      "requests": 28,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2355,9 +2478,9 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 31,
+      "status": "degraded",
+      "success_rate": 93.54838709677419
     },
     "input_modalities": [
       "text",
@@ -2520,9 +2643,9 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 3,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -2639,7 +2762,7 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 12,
+      "requests": 33,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2740,9 +2863,9 @@
     "description": "Add sound effects to an existing video that match the action on screen.",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -2801,7 +2924,7 @@
     "description": "Turn a description or opening image into a short 720p or 1080p video.",
     "health": {
       "listed": true,
-      "requests": 13,
+      "requests": 51,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2873,9 +2996,9 @@
     "description": "Dub a video with new speech while preserving the original framing and background. The clip ends at 60 seconds or when either input ends, whichever comes first.",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 19,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "video",
@@ -3019,6 +3142,83 @@
     ]
   },
   {
+    "added_date": 1797552000000,
+    "aliases": [],
+    "aspect_ratios": [],
+    "capabilities": [],
+    "category": "video",
+    "community": false,
+    "default_duration": 5,
+    "description": "Change a clip of up to 15 seconds with a text instruction, optionally matching up to four reference photos. Keeps the source length, motion and soundtrack. Renders a fast draft unless quality is high.",
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "max_duration": 15,
+    "max_reference_images": 4,
+    "max_reference_videos": 1,
+    "min_duration": 1,
+    "name": "prunaai/p-video-edit",
+    "output_modalities": [
+      "video",
+      "audio"
+    ],
+    "paid_only": true,
+    "pricing": {
+      "completionVideoSeconds": "0.025",
+      "currency": "pollen"
+    },
+    "pricing_default_label": "Draft",
+    "pricing_dimensions": [
+      {
+        "key": "quality",
+        "label": "Quality",
+        "values": {
+          "": "Draft",
+          "full": "Full"
+        }
+      }
+    ],
+    "pricing_variants": [
+      {
+        "description": "Applies when quality is high.",
+        "label": "Full quality",
+        "name": "full",
+        "pricing": {
+          "completionVideoSeconds": "0.045",
+          "currency": "pollen"
+        }
+      }
+    ],
+    "publisher": "Pruna",
+    "resolutions": [
+      "480p"
+    ],
+    "supported_endpoints": [
+      "/v1/images/generations",
+      "/image/{prompt}",
+      "/video/{prompt}",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "P-Video Edit",
+    "video_capabilities": [
+      "reference_images",
+      "reference_videos",
+      "audio_output"
+    ],
+    "video_tasks": [
+      "edit"
+    ]
+  },
+  {
     "added_date": 1796342400000,
     "aliases": [],
     "aspect_ratios": [],
@@ -3029,7 +3229,7 @@
     "description": "Upscale a clip to 4K while preserving its length, aspect ratio and audio. Optionally increase the frame rate to 60 fps.",
     "health": {
       "listed": true,
-      "requests": 3,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3130,7 +3330,7 @@
     "frame_conflicts": "all",
     "health": {
       "listed": true,
-      "requests": 4,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -3212,9 +3412,9 @@
     "description": "Animate an opening image or describe a scene to create video with synchronized sound.",
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -3303,7 +3503,7 @@
     "description": "Quickly draft a video up to 1080p from text or a starting image.",
     "health": {
       "listed": true,
-      "requests": 7,
+      "requests": 12,
       "status": "healthy",
       "success_rate": 100
     },
