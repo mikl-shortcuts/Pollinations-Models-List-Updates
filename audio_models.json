@@ -281,7 +281,7 @@
     "description": "OpenAI's most accurate Whisper model: speech to text in about 100 languages, with timestamps. More at https://ai.saauf.xyz/models/whisper-large-v3",
     "health": {
       "listed": true,
-      "requests": 2,
+      "requests": 4,
       "status": "healthy",
       "success_rate": 100
     },
@@ -319,7 +319,7 @@
     "description": "A faster, cheaper Whisper Large v3 with nearly the same accuracy: speech to text in about 100 languages. More at https://ai.saauf.xyz/models/whisper-large-v3-turbo",
     "health": {
       "listed": true,
-      "requests": 1,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -342,6 +342,78 @@
       "/v1/audio/transcriptions"
     ],
     "title": "Whisper Large v3 Turbo"
+  },
+  {
+    "added_date": 1797383273000,
+    "aliases": [
+      "fcfngor-ui/multilingual-tts"
+    ],
+    "alpha": true,
+    "brand_url": "https://mlalab.ai/",
+    "capabilities": [],
+    "category": "audio",
+    "community": true,
+    "description": "Text-to-speech in 27 languages. OpenAI-compatible. Returns MP3 audio with sub-second latency.",
+    "health": {
+      "listed": true,
+      "requests": 9,
+      "status": "degraded",
+      "success_rate": 88.88888888888889
+    },
+    "input_modalities": [
+      "text"
+    ],
+    "name": "community/fcfngor-ui/multilingual-tts",
+    "output_modalities": [
+      "audio"
+    ],
+    "paid_only": false,
+    "per_user_rpm": 20,
+    "pricing": {
+      "currency": "pollen"
+    },
+    "publisher": "MLALab",
+    "required_safety": [],
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "title": "Multilingual TTS"
+  },
+  {
+    "added_date": 1797384988000,
+    "aliases": [
+      "fcfngor-ui/translate-and-speak"
+    ],
+    "alpha": true,
+    "brand_url": "https://mlalab.ai/",
+    "capabilities": [],
+    "category": "audio",
+    "community": true,
+    "description": "Auto-translates text then speaks it. 27 languages. One API call for translation + TTS",
+    "health": {
+      "listed": true,
+      "requests": 7,
+      "status": "degraded",
+      "success_rate": 85.71428571428571
+    },
+    "input_modalities": [
+      "text"
+    ],
+    "name": "community/fcfngor-ui/translate-and-speak",
+    "output_modalities": [
+      "audio"
+    ],
+    "paid_only": false,
+    "per_user_rpm": 20,
+    "pricing": {
+      "currency": "pollen"
+    },
+    "publisher": "MLALab",
+    "required_safety": [],
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "title": "Translate & Speak"
   },
   {
     "added_date": 1795905460000,
@@ -437,7 +509,7 @@
     "description": "Read text aloud with little delay in any of 32 languages.",
     "health": {
       "listed": true,
-      "requests": 119,
+      "requests": 152,
       "status": "healthy",
       "success_rate": 100
     },
@@ -513,9 +585,9 @@
     "description": "Change the voice in a recording while keeping the speaker's timing and emotion.",
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "audio"
@@ -586,7 +658,7 @@
     "description": "Narrate text in 29 languages, with timestamps for highlighting the words as you listen.",
     "health": {
       "listed": true,
-      "requests": 18,
+      "requests": 104,
       "status": "healthy",
       "success_rate": 100
     },
@@ -663,7 +735,7 @@
     "description": "Turn a short description, such as footsteps on gravel, into a sound effect.",
     "health": {
       "listed": true,
-      "requests": 2,
+      "requests": 12,
       "status": "healthy",
       "success_rate": 100
     },
@@ -697,7 +769,7 @@
     "description": "Describe a sound effect or vocal sound and turn it into a clip or repeating loop.",
     "health": {
       "listed": true,
-      "requests": 58,
+      "requests": 313,
       "status": "healthy",
       "success_rate": 100
     },
@@ -735,7 +807,7 @@
     "description": "Read a script aloud with cues for pauses and emotion.",
     "health": {
       "listed": true,
-      "requests": 344,
+      "requests": 191,
       "status": "healthy",
       "success_rate": 100
     },
@@ -882,7 +954,7 @@
     "description": "Read a script in over 90 languages, using cues in the text to shape the performance.",
     "health": {
       "listed": true,
-      "requests": 1337,
+      "requests": 1237,
       "status": "healthy",
       "success_rate": 100
     },
@@ -954,7 +1026,7 @@
     "description": "Generate speech quickly in over 90 languages, with cues in the script to guide delivery.",
     "health": {
       "listed": true,
-      "requests": 11,
+      "requests": 142,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1076,7 +1148,7 @@
     "description": "Compose music from a detailed prompt or guide the result with a reference track.",
     "health": {
       "listed": true,
-      "requests": 12,
+      "requests": 7,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1119,7 +1191,7 @@
     "description": "Transcribe interviews in over 90 languages and label who said what.",
     "health": {
       "listed": true,
-      "requests": 70,
+      "requests": 52,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1281,9 +1353,9 @@
     "description": "Read a passage aloud in multiple languages and describe the emotion you want the voice to convey.",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -1355,7 +1427,7 @@
     "description": "Generate spoken clips quickly in a choice of 30 voices.",
     "health": {
       "listed": true,
-      "requests": 17,
+      "requests": 13,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1427,7 +1499,7 @@
     "description": "Narrate a passage in one of 30 voices and describe the delivery you want.",
     "health": {
       "listed": true,
-      "requests": 914,
+      "requests": 827,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1581,7 +1653,7 @@
     "description": "Read text aloud with a choice of 54 voices across eight languages.",
     "health": {
       "listed": true,
-      "requests": 39,
+      "requests": 10,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1671,7 +1743,7 @@
     "description": "Transcribe a recording with timestamps for each passage. The model detects the language.",
     "health": {
       "listed": true,
-      "requests": 68,
+      "requests": 37,
       "status": "healthy",
       "success_rate": 100
     },
@@ -1734,9 +1806,9 @@
     "description": "Narrate long passages in a consistent voice across 23 languages.",
     "health": {
       "listed": true,
-      "requests": 265,
+      "requests": 591,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 99.83079526226734
     },
     "input_modalities": [
       "text"
@@ -1867,9 +1939,9 @@
     "description": "Turn written replies into speech with little delay in any of 23 languages.",
     "health": {
       "listed": true,
-      "requests": 212,
+      "requests": 303,
       "status": "healthy",
-      "success_rate": 100
+      "success_rate": 99.33993399339934
     },
     "input_modalities": [
       "text"
@@ -2003,7 +2075,7 @@
     "description": "Transcribe speech in multiple languages and supply context for names or specialized terms.",
     "health": {
       "listed": true,
-      "requests": 34,
+      "requests": 14,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2041,7 +2113,7 @@
     "description": "Turn text into speech quickly using one of six voices.",
     "health": {
       "listed": true,
-      "requests": 447,
+      "requests": 470,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2085,7 +2157,7 @@
     "description": "Generate high-quality narration in one of six voices.",
     "health": {
       "listed": true,
-      "requests": 44,
+      "requests": 68,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2131,7 +2203,7 @@
     "description": "Turn recorded speech into a transcript or a timed subtitle file.",
     "health": {
       "listed": true,
-      "requests": 1366,
+      "requests": 1112,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2166,7 +2238,7 @@
     "description": "Transcribe speech quickly and cheaply, with word timestamps and subtitle files.",
     "health": {
       "listed": true,
-      "requests": 228,
+      "requests": 1158,
       "status": "healthy",
       "success_rate": 100
     },
@@ -2258,9 +2330,9 @@
     "description": "Read text aloud quickly in multiple languages.",
     "health": {
       "listed": true,
-      "requests": 112,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -2298,9 +2370,9 @@
     "description": "Read English dialogue or narration in one of six conversational voices.",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 1,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
@@ -2425,9 +2497,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 20,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -2502,9 +2574,9 @@
     "description": "Read text in one of 28 voices, with cues in the script for how each line should sound.",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -2566,7 +2638,7 @@
     "description": "Read text aloud in the Alloy voice or clone a voice from a reference recording.",
     "health": {
       "listed": true,
-      "requests": 41,
+      "requests": 44,
       "status": "healthy",
       "success_rate": 100
     },
