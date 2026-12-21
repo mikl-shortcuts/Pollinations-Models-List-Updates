@@ -33,6 +33,7 @@
       "promptTextTokens": "0.00000009"
     },
     "publisher": "Cohere",
+    "required_safety": [],
     "supported_endpoints": [
       "/v1/embeddings"
     ],
@@ -48,7 +49,7 @@
     "description": "Search text and images with low-latency multilingual embeddings of up to 2,048 dimensions.",
     "health": {
       "listed": true,
-      "requests": 4,
+      "requests": 2,
       "status": "healthy",
       "success_rate": 100
     },
@@ -67,6 +68,7 @@
       "promptTextTokens": "0.00000006"
     },
     "publisher": "Cohere",
+    "required_safety": [],
     "supported_endpoints": [
       "/v1/embeddings"
     ],
@@ -82,9 +84,9 @@
     "description": "Retrieve relevant text and images with high-quality multilingual embeddings of up to 2,048 dimensions.",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -101,6 +103,7 @@
       "promptTextTokens": "0.00000009"
     },
     "publisher": "Cohere",
+    "required_safety": [],
     "supported_endpoints": [
       "/v1/embeddings"
     ],
@@ -120,7 +123,7 @@
     "description": "Google's text embedding model for search, retrieval and classification, in over 100 languages. 3072 dimensions, or fewer with dimensions. More at https://ai.saauf.xyz/models/gemini-embedding-1",
     "health": {
       "listed": true,
-      "requests": 2,
+      "requests": 1,
       "status": "healthy",
       "success_rate": 100
     },
@@ -196,7 +199,7 @@
     "description": "NVIDIA's Llama Nemotron text embedding model for search and retrieval, 2048 dimensions. Takes input_type query or passage. More at https://ai.saauf.xyz/models/llama-nemotron-embed-vl-1b",
     "health": {
       "listed": true,
-      "requests": 3,
+      "requests": 1,
       "status": "down",
       "success_rate": 0
     },
@@ -234,9 +237,9 @@
     "description": "NVIDIA's compact text embedding model for search and retrieval, 2048 dimensions. Takes input_type query or passage. More at https://ai.saauf.xyz/models/nemotron-3-embed-1b",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "down",
-      "success_rate": 0
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -272,9 +275,9 @@
     "description": "NVIDIA's small, fast text embedding model for search and retrieval, 2048 dimensions. Takes input_type query or passage. More at https://ai.saauf.xyz/models/nemotron-3.5-embed-1b",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -310,9 +313,9 @@
     "description": "NVIDIA's largest text embedding model for search and retrieval, 4096 dimensions. Takes input_type query or passage. More at https://ai.saauf.xyz/models/nemotron-3.5-embed-8b",
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -347,9 +350,9 @@
     "description": "For its size, state of the art embeddings model for quick embeddings at a low cost. It has 768 dimensions each.",
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text"
@@ -384,7 +387,7 @@
     "description": "Match text, images, audio and video by meaning in up to 3,072 dimensions.",
     "health": {
       "listed": true,
-      "requests": 1144,
+      "requests": 1705,
       "status": "healthy",
       "success_rate": 100
     },
@@ -425,9 +428,9 @@
     "description": "Find relevant passages across languages with text embeddings of up to 3,072 dimensions.",
     "health": {
       "listed": true,
-      "requests": 0,
-      "status": "unknown",
-      "success_rate": null
+      "requests": 4,
+      "status": "healthy",
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
@@ -442,6 +445,7 @@
       "promptTextTokens": "0.0000000975"
     },
     "publisher": "OpenAI",
+    "required_safety": [],
     "supported_endpoints": [
       "/v1/embeddings"
     ],
@@ -460,7 +464,7 @@
     "description": "Find similar passages using low-cost text embeddings of up to 1,536 dimensions.",
     "health": {
       "listed": true,
-      "requests": 1192,
+      "requests": 929,
       "status": "healthy",
       "success_rate": 100
     },
@@ -477,6 +481,7 @@
       "promptTextTokens": "0.000000015"
     },
     "publisher": "OpenAI",
+    "required_safety": [],
     "supported_endpoints": [
       "/v1/embeddings"
     ],
@@ -495,7 +500,7 @@
     "description": "Search long documents across languages using text embeddings of up to 4,096 dimensions.",
     "health": {
       "listed": true,
-      "requests": 1028,
+      "requests": 911,
       "status": "healthy",
       "success_rate": 100
     },
@@ -512,6 +517,7 @@
       "promptTextTokens": "0.00000001"
     },
     "publisher": "Qwen",
+    "required_safety": [],
     "supported_endpoints": [
       "/v1/embeddings"
     ],
