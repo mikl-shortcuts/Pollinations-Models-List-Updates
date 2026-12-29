@@ -12,8 +12,8 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 11,
-      "status": "healthy",
+      "requests": 1,
+      "status": "unknown",
       "success_rate": 100
     },
     "input_modalities": [
@@ -37,6 +37,82 @@
       "/v1/chat/completions"
     ],
     "title": "Rodin Gen-2.5"
+  },
+  {
+    "added_date": 1798329600000,
+    "aliases": [],
+    "capabilities": [],
+    "category": "3d",
+    "community": false,
+    "description": "Generate a textured GLB from text and optional reference images with image planning and visual review.",
+    "flat_rate": true,
+    "health": {
+      "listed": true,
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
+    },
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_reference_images": 4,
+    "name": "inferenceport-ai/ip3d-v1.0",
+    "output_modalities": [
+      "3d"
+    ],
+    "paid_only": true,
+    "pricing": {
+      "completionImageTokens": "0.49",
+      "currency": "pollen",
+      "promptImageTokens": "0.03"
+    },
+    "pricing_default_label": "Medium resolution",
+    "pricing_dimensions": [
+      {
+        "key": "resolution",
+        "label": "Resolution",
+        "values": {
+          "": "Medium",
+          "high": "High",
+          "low": "Low"
+        }
+      }
+    ],
+    "pricing_variants": [
+      {
+        "description": "Lower-cost output detail.",
+        "label": "Low resolution",
+        "name": "low",
+        "pricing": {
+          "completionImageTokens": "0.45",
+          "currency": "pollen",
+          "promptImageTokens": "0.03"
+        }
+      },
+      {
+        "description": "Higher output detail.",
+        "label": "High resolution",
+        "name": "high",
+        "pricing": {
+          "completionImageTokens": "0.59",
+          "currency": "pollen",
+          "promptImageTokens": "0.03"
+        }
+      }
+    ],
+    "publisher": "InferencePort AI",
+    "resolutions": [
+      "medium",
+      "low",
+      "high"
+    ],
+    "supported_endpoints": [
+      "/3d/{prompt}",
+      "/v1/responses",
+      "/v1/chat/completions"
+    ],
+    "title": "IP3D v1.0"
   },
   {
     "added_date": 1797379200000,
@@ -88,8 +164,8 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 2,
-      "status": "healthy",
+      "requests": 7,
+      "status": "unknown",
       "success_rate": 100
     },
     "input_modalities": [
@@ -192,9 +268,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 24,
+      "requests": 20,
       "status": "healthy",
-      "success_rate": 95.83333333333334
+      "success_rate": 100
     },
     "input_modalities": [
       "text",
@@ -228,7 +304,7 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 25,
+      "requests": 12,
       "status": "healthy",
       "success_rate": 100
     },
@@ -300,9 +376,9 @@
     "flat_rate": false,
     "health": {
       "listed": true,
-      "requests": 1,
-      "status": "healthy",
-      "success_rate": 100
+      "requests": 0,
+      "status": "unknown",
+      "success_rate": null
     },
     "input_modalities": [
       "text",
@@ -369,9 +445,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
+      "requests": 1,
       "status": "unknown",
-      "success_rate": null
+      "success_rate": 100
     },
     "input_modalities": [
       "image"
@@ -403,9 +479,9 @@
     "flat_rate": true,
     "health": {
       "listed": true,
-      "requests": 0,
+      "requests": 1,
       "status": "unknown",
-      "success_rate": null
+      "success_rate": 100
     },
     "input_modalities": [
       "text"
